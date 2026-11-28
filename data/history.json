@@ -28274,5 +28274,14 @@
     "template_id": 1573499,
     "finished_at": "2026-11-28T22:26:52.258Z",
     "note": "Declined"
+  },
+  {
+    "game_id": "45795672",
+    "created_at": "2026-11-28T19:27:04.243Z",
+    "p1_id": "8294358602",
+    "p2_id": "41109944357",
+    "template_id": 1579667,
+    "finished_at": "2026-11-28T23:26:59.534Z",
+    "note": "Declined"
   }
 ]

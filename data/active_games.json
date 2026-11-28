@@ -61,14 +61,6 @@
     "game_state": "WaitingForPlayers"
   },
   {
-    "game_id": "45795672",
-    "created_at": "2026-11-28T19:27:04.243Z",
-    "p1_id": "8294358602",
-    "p2_id": "41109944357",
-    "template_id": 1579667,
-    "game_state": "WaitingForPlayers"
-  },
-  {
     "game_id": "45795673",
     "created_at": "2026-11-28T19:27:04.836Z",
     "p1_id": "3346775331",
@@ -252,13 +244,15 @@
     "created_at": "2026-11-28T22:26:53.639Z",
     "p1_id": "7992098821",
     "p2_id": "55103688501",
-    "template_id": 1573495
+    "template_id": 1573495,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45796747",
     "created_at": "2026-11-28T22:26:54.219Z",
     "p1_id": "4155523061",
     "p2_id": "28867016",
-    "template_id": 1579660
+    "template_id": 1579660,
+    "game_state": "WaitingForPlayers"
   }
 ]
