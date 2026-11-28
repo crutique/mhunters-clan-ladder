@@ -9,7 +9,7 @@ const TEMPLATES_FILE = path.join(__dirname, '../data/templates.json');
 const HISTORY_FILE = path.join(__dirname, '../data/history.json');
 
 const { UNRELIABLE_STRIKE_THRESHOLD, getUnreliableCooldownMs } = require('./reliability');
-const { buildVarietyContext, pickOpponentIndex, notePairing, noteTemplate, pickTemplate } = require('./pairing');
+const { buildVarietyContext, planPairings, notePairing, noteTemplate, pickTemplate } = require('./pairing');
 
 // --- Helper Functions ---
 
@@ -33,14 +33,6 @@ function ladderGameName(templateName) {
     return `${full.slice(0, GAME_NAME_MAX - 3).trimEnd()}...`;
 }
 
-function shuffle(array) {
-    for (let i = array.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-}
-
 function parseDate(value) {
     if (!value) return null;
     const parsed = new Date(value);
@@ -62,25 +54,6 @@ function getLastAssignedAt(id, players, activeGames) {
     });
 
     return latest;
-}
-
-// Pop a pair from `slots`, preferring opponents neither player faced recently.
-// Never pairs a player with themselves, with their last opponent, or with
-// someone they already have an open game against.
-function popDistinctPair(slots, players, ctx) {
-    if (slots.length < 2) return null;
-
-    const first = slots.pop();
-    const i = pickOpponentIndex(first, slots, players, ctx);
-    if (i >= 0) {
-        const candidate = slots.splice(i, 1)[0];
-        notePairing(ctx, first, candidate);
-        return [first, candidate];
-    }
-
-    // No valid opponent found; restore first and stop pairing.
-    slots.push(first);
-    return null;
 }
 
 // --- Main Matchmaker Logic ---
@@ -157,40 +130,23 @@ async function runMatchmaker() {
     // Priority 2: Inactive vs Inactive
     // Priority 3: Active vs Inactive (Fillers - optional, user said "PREFER" pairing inactives with inactives)
 
-    shuffle(activeSlots);
-    shuffle(inactiveSlots);
-
     const variety = buildVarietyContext(history, activeGames);
-
     const pairs = [];
+    const keep = planned => {
+        planned.pairs.forEach(([a, b]) => { notePairing(variety, a, b); pairs.push([a, b]); });
+        return planned.leftover;
+    };
 
-    // Match Actives (fill their open slots)
-    let pair = null;
-    while ((pair = popDistinctPair(activeSlots, players, variety))) {
-        pairs.push(pair);
-    }
+    // Each tier is planned as a whole so leftovers are repaired before any game is made.
+    const activeLeft = keep(planPairings(activeSlots, players, variety));
+    const inactiveLeft = keep(planPairings(inactiveSlots, players, variety));
 
-    // Match Inactives (fill their open slots)
-    while ((pair = popDistinctPair(inactiveSlots, players, variety))) {
-        pairs.push(pair);
-    }
-
-    // If we have leftovers from both, maybe match them?
-    // User said: "active players don't get annoyed by geting paired too often with inactives"
-    // implies it's okay sometimes.
-    while (activeSlots.length > 0 && inactiveSlots.length > 0) {
-        const activePlayer = activeSlots.pop();
-        const matchedIndex = pickOpponentIndex(activePlayer, inactiveSlots, players, variety);
-        if (matchedIndex >= 0) {
-            const inactivePlayer = inactiveSlots.splice(matchedIndex, 1)[0];
-            notePairing(variety, activePlayer, inactivePlayer);
-            console.log("Matching leftover Active vs Inactive...");
-            pairs.push([activePlayer, inactivePlayer]);
-        } else {
-            // No valid match, put active player back and stop
-            activeSlots.push(activePlayer);
-            break;
-        }
+    // Leftovers from both tiers may fill each other (active vs inactive only).
+    if (activeLeft.length && inactiveLeft.length) {
+        const cross = keep(planPairings([...activeLeft, ...inactiveLeft], players, variety, {
+            canPair: (a, b) => activePlayers.has(a) !== activePlayers.has(b),
+        }));
+        if (cross.length < activeLeft.length + inactiveLeft.length) console.log('Matching leftover Active vs Inactive...');
     }
 
     console.log(`Created ${pairs.length} pairs.`);

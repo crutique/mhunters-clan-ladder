@@ -1,8 +1,10 @@
-// Variety rules for the matchmaker: avoid repeat opponents and repeat maps.
-// Hard rules: never yourself, never your last opponent (the original rule).
-// Preferences, strongest first: no second open game with the same opponent,
-// then no opponent from either player's last few games. When nobody satisfies a
-// preference the matchmaker falls back rather than leave a slot unfilled.
+// Pairing and variety rules for the matchmaker.
+// A round is planned as a whole: the busiest players are paired first, then
+// leftovers are repaired by swapping partners with earlier pairs.
+// Never allowed: yourself, your last opponent, or a second game with someone
+// you already have an open game with (or are paired with this round).
+// Preferred: opponents from neither player's last few games, and maps neither
+// player played recently.
 
 const RECENT_OPPONENTS = 3; // opponents from a player's last N games are avoided
 const RECENT_MAPS = 5; // templates from a player's last N games are avoided
@@ -54,27 +56,136 @@ function wereLastOpponents(players, a, b) {
         (p2 && String(p2.last_opponent) === String(a));
 }
 
-// Hard rules: not yourself, not each other's last opponent.
-function allowedPair(players, a, b) {
-    if (String(a) === String(b)) return false;
-    return !wereLastOpponents(players, a, b);
+const BLOCKED = Infinity;
+const RECENT_COST = 1;
+
+// Cost of pairing a with b before counting this round's other pairs.
+function baseCost(players, ctx, a, b) {
+    if (String(a) === String(b)) return BLOCKED;
+    if (wereLastOpponents(players, a, b)) return BLOCKED;
+    if (ctx.openPairs.has(pairKey(a, b))) return BLOCKED;
+    return recentlyFaced(ctx, a, b) ? RECENT_COST : 0;
 }
 
-// Index in `candidates` of the best opponent for `first`, or -1.
-// Scans from the end (slots are shuffled, so this stays random).
-function pickOpponentIndex(first, candidates, players, ctx) {
-    const best = [-1, -1, -1]; // fresh, recent-but-not-open, already-open
-    for (let i = candidates.length - 1; i >= 0; i--) {
-        const c = candidates[i];
-        if (!allowedPair(players, first, c)) continue;
-        const tier = ctx.openPairs.has(pairKey(first, c)) ? 2 : recentlyFaced(ctx, first, c) ? 1 : 0;
-        if (tier === 0) return i;
-        if (best[tier] === -1) best[tier] = i;
+function shuffled(list, random) {
+    const out = [...list];
+    for (let i = out.length - 1; i > 0; i--) {
+        const j = Math.floor(random() * (i + 1));
+        [out[i], out[j]] = [out[j], out[i]];
     }
-    return best[1] !== -1 ? best[1] : best[2];
+    return out;
 }
 
-// Record a newly made pairing so later picks in the same run see it.
+// Plan a round. `slots` lists a player id once per open slot.
+// `canPair(a, b)` adds a caller rule (e.g. one active and one inactive).
+// Returns { pairs, leftover } where leftover lists unfilled slots.
+function planPairings(slots, players, ctx, opts = {}) {
+    const random = opts.random || Math.random;
+    const canPair = opts.canPair || (() => true);
+    const remaining = new Map();
+    for (const id of slots) remaining.set(String(id), (remaining.get(String(id)) || 0) + 1);
+
+    const pairs = [];
+    const inRound = new Set();
+    const cost = (a, b) => {
+        if (!canPair(a, b)) return BLOCKED;
+        if (inRound.has(pairKey(a, b))) return BLOCKED;
+        return baseCost(players, ctx, a, b);
+    };
+    const add = (a, b) => {
+        pairs.push([a, b]); inRound.add(pairKey(a, b));
+        remaining.set(a, remaining.get(a) - 1); remaining.set(b, remaining.get(b) - 1);
+    };
+    const remove = (i) => {
+        const [a, b] = pairs.splice(i, 1)[0]; inRound.delete(pairKey(a, b));
+        remaining.set(a, remaining.get(a) + 1); remaining.set(b, remaining.get(b) + 1);
+    };
+    const open = () => shuffled([...remaining].filter(([, n]) => n > 0).map(([id]) => id), random);
+
+    // 1. Greedy: busiest player first, paired with the cheapest, busiest opponent.
+    const stuck = new Set();
+    for (;;) {
+        const ids = open().filter(id => !stuck.has(id)).sort((x, y) => remaining.get(y) - remaining.get(x));
+        if (ids.length < 2) break;
+        const x = ids[0];
+        let best = null;
+        for (const y of ids.slice(1)) {
+            const c = cost(x, y);
+            if (c === BLOCKED) continue;
+            if (!best || c < best.c || (c === best.c && remaining.get(y) > remaining.get(best.y))) best = { y, c };
+        }
+        if (best) add(x, best.y); else stuck.add(x);
+    }
+
+    // 2. Repair leftovers by breaking an earlier pair (A, B):
+    //    one player X with 2+ slots -> (X, A) + (X, B)
+    //    two players X, Y           -> (X, A) + (Y, B)
+    const pairCost = ([a, b]) => baseCost(players, ctx, a, b);
+    for (let guard = 0; guard < 500; guard++) {
+        const left = open();
+        let fixed = false;
+        outer:
+        for (let li = 0; li < left.length; li++) {
+            const x = left[li];
+            const partners = remaining.get(x) >= 2 ? [x, ...left.filter(id => id !== x)] : left.filter(id => id !== x);
+            for (const y of partners) {
+                for (let i = 0; i < pairs.length; i++) {
+                    const [a, b] = pairs[i];
+                    const old = pairCost(pairs[i]);
+                    remove(i);
+                    for (const [p, q] of [[a, b], [b, a]]) {
+                        const c1 = cost(x, p);
+                        if (c1 === BLOCKED) continue;
+                        inRound.add(pairKey(x, p));
+                        const c2 = cost(y, q);
+                        inRound.delete(pairKey(x, p));
+                        if (c2 === BLOCKED) continue;
+                        if (c1 + c2 > old + 2 * RECENT_COST) continue; // keep variety reasonable
+                        add(x, p); add(y, q);
+                        fixed = true;
+                        break outer;
+                    }
+                    pairs.splice(i, 0, [a, b]); inRound.add(pairKey(a, b));
+                    remaining.set(a, remaining.get(a) - 1); remaining.set(b, remaining.get(b) - 1);
+                }
+            }
+        }
+        if (!fixed) break;
+    }
+
+    // 3. Improve variety: swap partners between two pairs when that removes recent rematches.
+    for (let pass = 0; pass < 3; pass++) {
+        let improved = false;
+        for (let i = 0; i < pairs.length; i++) {
+            if (pairCost(pairs[i]) === 0) continue;
+            for (let j = 0; j < pairs.length; j++) {
+                if (i === j) continue;
+                const [a, b] = pairs[i];
+                const [c, d] = pairs[j];
+                const before = pairCost(pairs[i]) + pairCost(pairs[j]);
+                for (const [p1, p2] of [[[a, c], [b, d]], [[a, d], [b, c]]]) {
+                    const k1 = pairKey(...p1), k2 = pairKey(...p2);
+                    if (k1 === k2) continue;
+                    inRound.delete(pairKey(a, b)); inRound.delete(pairKey(c, d));
+                    const c1 = cost(...p1), c2 = cost(...p2);
+                    if (c1 !== BLOCKED && c2 !== BLOCKED && c1 + c2 < before) {
+                        pairs[i] = p1; pairs[j] = p2; inRound.add(k1); inRound.add(k2);
+                        improved = true;
+                        break;
+                    }
+                    inRound.add(pairKey(a, b)); inRound.add(pairKey(c, d));
+                }
+            }
+        }
+        if (!improved) break;
+    }
+
+    const leftover = [];
+    for (const [id, n] of remaining) for (let k = 0; k < n; k++) leftover.push(id);
+    return { pairs, leftover };
+}
+
+// Record pairings so later planning in the same run sees them as open games.
 function notePairing(ctx, a, b) {
     ctx.openPairs.add(pairKey(a, b));
     for (const [x, y] of [[a, b], [b, a]]) {
@@ -108,5 +219,5 @@ function pickTemplate(a, b, templates, ctx, random = Math.random) {
 
 module.exports = {
     RECENT_OPPONENTS, RECENT_MAPS, pairKey,
-    buildVarietyContext, allowedPair, pickOpponentIndex, notePairing, noteTemplate, pickTemplate,
+    buildVarietyContext, planPairings, notePairing, noteTemplate, pickTemplate,
 };

@@ -1,40 +1,73 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const {
-    buildVarietyContext, pickOpponentIndex, notePairing, noteTemplate, pickTemplate,
-} = require('./pairing');
+const { buildVarietyContext, planPairings, noteTemplate, pickTemplate, pairKey } = require('./pairing');
 
 const g = (p1, p2, template, day) => ({
     p1_id: p1, p2_id: p2, template_id: template, created_at: `2026-11-${String(day).padStart(2, '0')}T00:00:00Z`,
 });
+const slotsFor = caps => Object.entries(caps).flatMap(([id, n]) => Array(n).fill(id));
+// Small seeded RNG so random tie-breaks are repeatable.
+const rng = seed => () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+const keys = pairs => pairs.map(([a, b]) => pairKey(a, b));
 
-test('avoids a second open game with the same opponent whenever anyone else is free', () => {
-    const ctx = buildVarietyContext([g('A', 'C', 1, 25)], [g('A', 'B', 1, 20)]);
-    assert.strictEqual(pickOpponentIndex('A', ['B', 'C'], {}, ctx), 1, 'recent C beats open-game B');
-    assert.strictEqual(pickOpponentIndex('A', ['B'], {}, ctx), 0, 'B only when nobody else is left');
+test('never pairs the same two players twice in one round', () => {
+    for (let seed = 1; seed <= 300; seed++) {
+        const caps = { A: 3, B: 2, C: 1, D: 1, E: 1 };
+        const { pairs } = planPairings(slotsFor(caps), {}, buildVarietyContext(), { random: rng(seed) });
+        assert.strictEqual(new Set(keys(pairs)).size, pairs.length, `seed ${seed}`);
+    }
 });
 
-test('a pairing made earlier in the same run counts as an open game', () => {
-    const ctx = buildVarietyContext([], []);
-    notePairing(ctx, 'A', 'B');
-    assert.strictEqual(pickOpponentIndex('A', ['B', 'D'], {}, ctx), 1);
+test('plans ahead so busy players are not left only with each other', () => {
+    // A random slot-by-slot pairer often ends with A and B holding the last slots.
+    for (let seed = 1; seed <= 300; seed++) {
+        const caps = { A: 3, B: 2, C: 1, D: 1, E: 1 };
+        const { pairs, leftover } = planPairings(slotsFor(caps), {}, buildVarietyContext(), { random: rng(seed) });
+        assert.strictEqual(pairs.length, 4, `seed ${seed}: all 8 slots filled`);
+        assert.deepStrictEqual(leftover, [], `seed ${seed}`);
+    }
+});
+
+test('repairs a player left with several open slots by splitting an earlier pair', () => {
+    const ctx = buildVarietyContext();
+    const { pairs, leftover } = planPairings(['X', 'X', 'A', 'B'], {}, ctx, { random: rng(7) });
+    assert.deepStrictEqual(keys(pairs).sort(), [pairKey('X', 'A'), pairKey('X', 'B')].sort());
+    assert.deepStrictEqual(leftover, []);
+});
+
+test('never makes a second game with someone you already have an open game with', () => {
+    const ctx = buildVarietyContext([], [g('A', 'B', 1, 20)]);
+    const { pairs, leftover } = planPairings(['A', 'B'], {}, ctx);
+    assert.deepStrictEqual(pairs, []);
+    assert.deepStrictEqual(leftover.sort(), ['A', 'B']);
+});
+
+test('leaves a slot empty rather than repeat a pair when nothing else works', () => {
+    const { pairs, leftover } = planPairings(['A', 'A', 'B', 'B'], {}, buildVarietyContext());
+    assert.strictEqual(pairs.length, 1);
+    assert.deepStrictEqual(leftover.sort(), ['A', 'B']);
 });
 
 test('keeps the original last-opponent rule', () => {
-    const ctx = buildVarietyContext([], []);
-    assert.strictEqual(pickOpponentIndex('A', ['B'], { A: { last_opponent: 'B' } }, ctx), -1);
+    const { pairs } = planPairings(['A', 'B'], { A: { last_opponent: 'B' } }, buildVarietyContext());
+    assert.deepStrictEqual(pairs, []);
 });
 
-test('prefers an opponent not faced recently, but falls back rather than skip', () => {
-    const ctx = buildVarietyContext([g('A', 'B', 1, 10)], []);
-    assert.strictEqual(pickOpponentIndex('A', ['C', 'B'], {}, ctx), 0, 'picks C over recent B');
-    assert.strictEqual(pickOpponentIndex('A', ['B'], {}, ctx), 0, 'B still allowed when alone');
+test('prefers opponents not faced recently, but still fills the slot', () => {
+    const ctx = buildVarietyContext([g('A', 'B', 1, 10), g('C', 'D', 1, 11)], []);
+    const { pairs } = planPairings(['A', 'B', 'C', 'D'], {}, ctx, { random: rng(3) });
+    assert.deepStrictEqual(keys(pairs).sort().join(), [pairKey('A', 'C'), pairKey('B', 'D')].sort().join()) ;
+    const alone = planPairings(['A', 'B'], {}, ctx);
+    assert.strictEqual(alone.pairs.length, 1, 'recent opponent allowed when it is the only option');
 });
 
-test('only the last few opponents count as recent', () => {
-    const history = [g('A', 'B', 1, 1), g('A', 'C', 1, 2), g('A', 'D', 1, 3), g('A', 'E', 1, 4)];
-    const ctx = buildVarietyContext(history, []);
-    assert.strictEqual(pickOpponentIndex('A', ['C', 'B'], {}, ctx), 1, 'B dropped out of the window');
+test('caller rule restricts pairings (active vs inactive leftovers)', () => {
+    const active = new Set(['A', 'B']);
+    const { pairs } = planPairings(['A', 'B', 'X', 'Y'], {}, buildVarietyContext(), {
+        canPair: (a, b) => active.has(a) !== active.has(b), random: rng(5),
+    });
+    assert.strictEqual(pairs.length, 2);
+    for (const [a, b] of pairs) assert.notStrictEqual(active.has(a), active.has(b));
 });
 
 test('picks a map neither player played recently', () => {
