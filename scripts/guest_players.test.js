@@ -46,7 +46,7 @@ function sandbox(script, players, { title, clanId = null, lookupError = false, a
             games.push(args);
             return { gameID: 500 + games.length };
         } };
-        if (['./config', './player_eligibility', './reliability'].includes(name)) return require(name);
+        if (['./config', './player_eligibility', './reliability', './pairing'].includes(name)) return require(name);
         throw new Error(`Unexpected dependency: ${name}`);
     };
     vm.runInNewContext(fs.readFileSync(filename, 'utf8'), {

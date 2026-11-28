@@ -2,7 +2,7 @@
 
 Welcome to the automated 1v1 ladder for the M'Hunters clan!
 
-**Current Leaderboard**: [Click Here to View](https://norman1.github.io/mhunters-clan-ladder/)
+**Current Leaderboard**: [Click Here to View](https://crutique.github.io/mhunters-clan-ladder/)
 
 ## Branching & Deployments
 
@@ -37,7 +37,7 @@ are voided); rejoining the clan reactivates you with your old rating.
 
 ### 2. Update Your Game Cap
 
-On the [Actions page](https://norman1.github.io/mhunters-clan-ladder/actions.html),
+On the [Actions page](https://crutique.github.io/mhunters-clan-ladder/actions.html),
 select the player under **Set Game Cap**, choose 0–3, and click **Set Cap**.
 The button opens a prepared GitHub issue. Review it and click **Submit new issue**
 on GitHub to apply the change. A maintainer with repository write access must

@@ -11,7 +11,7 @@
 (function () {
   'use strict';
 
-  var API = 'https://api.github.com/repos/Norman1/mhunters-clan-ladder/' +
+  var API = 'https://api.github.com/repos/crutique/mhunters-clan-ladder/' +
             'actions/workflows/schedule.yml/runs?status=completed&per_page=1';
   var CACHE_KEY = 'mh-heartbeat';
   var CACHE_MS = 5 * 60 * 1000;

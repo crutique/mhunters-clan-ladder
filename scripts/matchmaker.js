@@ -6,8 +6,10 @@ const { isLadderEligible } = require('./player_eligibility');
 const PLAYERS_FILE = path.join(__dirname, '../data/players.json');
 const ACTIVE_GAMES_FILE = path.join(__dirname, '../data/active_games.json');
 const TEMPLATES_FILE = path.join(__dirname, '../data/templates.json');
+const HISTORY_FILE = path.join(__dirname, '../data/history.json');
 
 const { UNRELIABLE_STRIKE_THRESHOLD, getUnreliableCooldownMs } = require('./reliability');
+const { buildVarietyContext, pickOpponentIndex, notePairing, noteTemplate, pickTemplate } = require('./pairing');
 
 // --- Helper Functions ---
 
@@ -62,26 +64,18 @@ function getLastAssignedAt(id, players, activeGames) {
     return latest;
 }
 
-function popDistinctPair(slots, players) {
+// Pop a pair from `slots`, preferring opponents neither player faced recently.
+// Never pairs a player with themselves, with their last opponent, or with
+// someone they already have an open game against.
+function popDistinctPair(slots, players, ctx) {
     if (slots.length < 2) return null;
 
     const first = slots.pop();
-
-    // Helper to check if two players were each other's last opponent
-    const wereLastOpponents = (id1, id2) => {
-        const p1 = players[id1];
-        const p2 = players[id2];
-        return (p1 && String(p1.last_opponent) === String(id2)) ||
-            (p2 && String(p2.last_opponent) === String(id1));
-    };
-
-    // Try to find a valid opponent (not same player, not last opponent)
-    for (let i = slots.length - 1; i >= 0; i--) {
-        const candidate = slots[i];
-        if (candidate !== first && !wereLastOpponents(first, candidate)) {
-            slots.splice(i, 1);
-            return [first, candidate];
-        }
+    const i = pickOpponentIndex(first, slots, players, ctx);
+    if (i >= 0) {
+        const candidate = slots.splice(i, 1)[0];
+        notePairing(ctx, first, candidate);
+        return [first, candidate];
     }
 
     // No valid opponent found; restore first and stop pairing.
@@ -98,6 +92,7 @@ async function runMatchmaker() {
     const players = loadJSON(PLAYERS_FILE);
     const activeGames = loadJSON(ACTIVE_GAMES_FILE);
     const templates = loadJSON(TEMPLATES_FILE);
+    const history = loadJSON(HISTORY_FILE) || [];
     const now = new Date();
     let playersUpdated = false;
 
@@ -165,42 +160,30 @@ async function runMatchmaker() {
     shuffle(activeSlots);
     shuffle(inactiveSlots);
 
+    const variety = buildVarietyContext(history, activeGames);
+
     const pairs = [];
 
     // Match Actives (fill their open slots)
     let pair = null;
-    while ((pair = popDistinctPair(activeSlots, players))) {
+    while ((pair = popDistinctPair(activeSlots, players, variety))) {
         pairs.push(pair);
     }
 
     // Match Inactives (fill their open slots)
-    while ((pair = popDistinctPair(inactiveSlots, players))) {
+    while ((pair = popDistinctPair(inactiveSlots, players, variety))) {
         pairs.push(pair);
     }
 
     // If we have leftovers from both, maybe match them?
     // User said: "active players don't get annoyed by geting paired too often with inactives"
     // implies it's okay sometimes.
-    // Helper to check if two players were each other's last opponent
-    const wereLastOpponents = (id1, id2) => {
-        const p1 = players[id1];
-        const p2 = players[id2];
-        return (p1 && String(p1.last_opponent) === String(id2)) ||
-            (p2 && String(p2.last_opponent) === String(id1));
-    };
-
     while (activeSlots.length > 0 && inactiveSlots.length > 0) {
         const activePlayer = activeSlots.pop();
-        // Find an inactive player who isn't the last opponent
-        let matchedIndex = -1;
-        for (let i = inactiveSlots.length - 1; i >= 0; i--) {
-            if (!wereLastOpponents(activePlayer, inactiveSlots[i])) {
-                matchedIndex = i;
-                break;
-            }
-        }
+        const matchedIndex = pickOpponentIndex(activePlayer, inactiveSlots, players, variety);
         if (matchedIndex >= 0) {
             const inactivePlayer = inactiveSlots.splice(matchedIndex, 1)[0];
+            notePairing(variety, activePlayer, inactivePlayer);
             console.log("Matching leftover Active vs Inactive...");
             pairs.push([activePlayer, inactivePlayer]);
         } else {
@@ -232,8 +215,9 @@ async function runMatchmaker() {
 
         console.log(`Pairing: ${p1.name} vs ${p2.name}`);
 
-        // 4. Select Template (Random weighted could be better, just picking random for now)
-        const template = templates[Math.floor(Math.random() * templates.length)];
+        // 4. Select Template: random among maps neither player played recently
+        const template = pickTemplate(p1Id, p2Id, templates, variety);
+        noteTemplate(variety, p1Id, p2Id, template.id);
 
         // 5. Create Game
         try {
@@ -253,7 +237,7 @@ Contender 2: ${p2.name}, ${rankLabel2} with ${p2.elo} Elo
 
 IMPORTANT: Please join this game even if your opponent declines! This is how the ladder knows you are active. Active players get matched against other active players.
 
-Ask a ladder maintainer to change your settings via https://norman1.github.io/mhunters-clan-ladder/ . You can reach the maintainers in our clan Discord.`;
+Ask a ladder maintainer to change your settings via https://crutique.github.io/mhunters-clan-ladder/ . You can reach the maintainers in our clan Discord.`;
 
             const result = await createGame(template.id, playersPayload, ladderGameName(template.name), description);
 

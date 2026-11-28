@@ -22,7 +22,7 @@
      Pure helpers (no DOM — testable in node)
      ------------------------------------------------------------ */
 
-  var ISSUE_BASE = 'https://github.com/Norman1/mhunters-clan-ladder/issues/new?title=';
+  var ISSUE_BASE = 'https://github.com/crutique/mhunters-clan-ladder/issues/new?title=';
 
   /* title builders — byte-exact bot command formats */
   function admitGuestTitle(id, name, cap) { return 'AdmitGuest: ' + id + ' Cap: ' + cap + ' Name: ' + name; }
@@ -183,19 +183,19 @@
 
     // issue URLs — byte-exact incl. unicode percent-encoding (♦ = %E2%99%A6)
     eq(issueUrl(admitGuestTitle('430635', 'Farah♦', '2')),
-      'https://github.com/Norman1/mhunters-clan-ladder/issues/new?title=AdmitGuest%3A%20430635%20Cap%3A%202%20Name%3A%20Farah%E2%99%A6',
+      'https://github.com/crutique/mhunters-clan-ladder/issues/new?title=AdmitGuest%3A%20430635%20Cap%3A%202%20Name%3A%20Farah%E2%99%A6',
       'guest url encodes unicode name byte-exact');
     eq(issueUrl(capTitle('28867016', '1')),
-      'https://github.com/Norman1/mhunters-clan-ladder/issues/new?title=Update%3A%2028867016%20Cap%3A%201',
+      'https://github.com/crutique/mhunters-clan-ladder/issues/new?title=Update%3A%2028867016%20Cap%3A%201',
       'cap url encodes colon + spaces');
     eq(issueUrl(revokeGuestTitle('49')),
-      'https://github.com/Norman1/mhunters-clan-ladder/issues/new?title=RevokeGuest%3A%2049',
+      'https://github.com/crutique/mhunters-clan-ladder/issues/new?title=RevokeGuest%3A%2049',
       'revoke guest url');
     eq(issueUrl(addTemplateTitle('1573498', 'Imperium Romanum - 35/85')),
-      'https://github.com/Norman1/mhunters-clan-ladder/issues/new?title=AddTemplate%3A%201573498%20Name%3A%20Imperium%20Romanum%20-%2035%2F85',
+      'https://github.com/crutique/mhunters-clan-ladder/issues/new?title=AddTemplate%3A%201573498%20Name%3A%20Imperium%20Romanum%20-%2035%2F85',
       'add-template url encodes slash in map name');
     eq(issueUrl(removeTemplateTitle('1390041')),
-      'https://github.com/Norman1/mhunters-clan-ladder/issues/new?title=RemoveTemplate%3A%201390041',
+      'https://github.com/crutique/mhunters-clan-ladder/issues/new?title=RemoveTemplate%3A%201390041',
       'remove-template url');
 
     // id format validation

@@ -54,7 +54,7 @@ async function pageFor(browser, width = 1280, playerData = players, failData = f
 async function lastTitle(page) {
     const opened = await page.evaluate(() => window.preparedIssues.at(-1));
     const url = new URL(opened.url);
-    equal(url.origin + url.pathname, 'https://github.com/Norman1/mhunters-clan-ladder/issues/new', 'correct issue destination');
+    equal(url.origin + url.pathname, 'https://github.com/crutique/mhunters-clan-ladder/issues/new', 'correct issue destination');
     equal(opened.target, '_blank');
     equal(opened.features, 'noopener');
     return url.searchParams.get('title');
