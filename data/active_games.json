@@ -42,7 +42,7 @@
     "p2_id": "8294358602",
     "template_id": "1579665",
     "game_state": "Playing",
-    "current_turn": 4
+    "current_turn": 5
   },
   {
     "game_id": "45795670",
@@ -215,7 +215,8 @@
     "p1_id": "7992098821",
     "p2_id": "55103688501",
     "template_id": 1573495,
-    "game_state": "WaitingForPlayers"
+    "game_state": "Playing",
+    "current_turn": 0
   },
   {
     "game_id": "45796747",
