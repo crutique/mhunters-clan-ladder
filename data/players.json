@@ -173,11 +173,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1333,
+    "elo": 1336,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "81598466",
-    "last_assigned_at": "2026-11-29T06:27:28.404Z"
+    "last_opponent": "95151481274",
+    "last_assigned_at": "2026-11-29T17:27:56.520Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -840,7 +840,7 @@
     "last_opponent": "28867016"
   },
   "95151481274": {
-    "elo": 1017,
+    "elo": 1012,
     "missed_games": 0,
     "in_clan": false,
     "name": "rivancaleb",
@@ -851,8 +851,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-29T06:27:28.404Z",
-    "last_opponent": "81598466"
+    "last_assigned_at": "2026-11-29T17:27:57.323Z",
+    "last_opponent": "88110265403"
   },
   "4957355558": {
     "elo": 1068,
@@ -912,7 +912,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-28T20:26:52.655Z",
+    "last_assigned_at": "2026-11-29T17:27:57.323Z",
     "last_opponent": "41109944357",
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
@@ -952,7 +952,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-11-29T05:27:26.032Z",
+    "last_assigned_at": "2026-11-29T17:27:56.520Z",
     "last_opponent": "38118104339"
   }
 }

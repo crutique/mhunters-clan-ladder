@@ -241,12 +241,17 @@
     "game_state": "WaitingForPlayers"
   },
   {
-    "game_id": "45798691",
-    "created_at": "2026-11-29T06:27:28.404Z",
+    "game_id": "45801810",
+    "created_at": "2026-11-29T17:27:56.520Z",
     "p1_id": "88110265403",
-    "p2_id": "95151481274",
-    "template_id": 1579661,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "p2_id": "41109944357",
+    "template_id": 1574451
+  },
+  {
+    "game_id": "45801811",
+    "created_at": "2026-11-29T17:27:57.323Z",
+    "p1_id": "95151481274",
+    "p2_id": "38118104339",
+    "template_id": 1574451
   }
 ]
