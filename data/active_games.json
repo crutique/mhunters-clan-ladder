@@ -247,6 +247,7 @@
     "created_at": "2026-11-29T06:27:28.404Z",
     "p1_id": "88110265403",
     "p2_id": "95151481274",
-    "template_id": 1579661
+    "template_id": 1579661,
+    "game_state": "WaitingForPlayers"
   }
 ]
