@@ -245,13 +245,15 @@
     "created_at": "2026-11-29T17:27:56.520Z",
     "p1_id": "88110265403",
     "p2_id": "41109944357",
-    "template_id": 1574451
+    "template_id": 1574451,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45801811",
     "created_at": "2026-11-29T17:27:57.323Z",
     "p1_id": "95151481274",
     "p2_id": "38118104339",
-    "template_id": 1574451
+    "template_id": 1574451,
+    "game_state": "WaitingForPlayers"
   }
 ]
