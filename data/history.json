@@ -28301,5 +28301,23 @@
     "template_id": 1574451,
     "finished_at": "2026-11-29T05:27:23.519Z",
     "note": "Declined"
+  },
+  {
+    "game_id": "45795686",
+    "created_at": "2026-11-28T19:27:11.955Z",
+    "p1_id": "81598466",
+    "p2_id": "95151481274",
+    "template_id": 1594270,
+    "finished_at": "2026-11-29T06:27:26.066Z",
+    "note": "Declined"
+  },
+  {
+    "game_id": "45795687",
+    "created_at": "2026-11-28T19:27:12.542Z",
+    "p1_id": "88110265403",
+    "p2_id": "81598466",
+    "template_id": 1594267,
+    "finished_at": "2026-11-29T06:27:26.225Z",
+    "note": "Declined"
   }
 ]

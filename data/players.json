@@ -27,10 +27,10 @@
     "name": "Tim 🍌",
     "elo": 723,
     "game_cap": 2,
-    "missed_games": 1,
-    "last_opponent": "28867016",
+    "missed_games": 3,
+    "last_opponent": "88110265403",
     "last_assigned_at": "2026-11-28T19:27:12.542Z",
-    "last_missed_at": "2026-11-28T19:27:00.604Z"
+    "last_missed_at": "2026-11-29T06:27:26.225Z"
   },
   "266160220": {
     "name": "(CZ-SK)eXitus",
@@ -176,8 +176,8 @@
     "elo": 1333,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "56133341636",
-    "last_assigned_at": "2026-11-28T19:27:12.542Z"
+    "last_opponent": "81598466",
+    "last_assigned_at": "2026-11-29T06:27:28.404Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -851,8 +851,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-28T19:27:11.955Z",
-    "last_opponent": "55103688501"
+    "last_assigned_at": "2026-11-29T06:27:28.404Z",
+    "last_opponent": "81598466"
   },
   "4957355558": {
     "elo": 1068,
