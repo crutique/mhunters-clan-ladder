@@ -197,15 +197,6 @@
     "game_state": "WaitingForPlayers"
   },
   {
-    "game_id": "45796042",
-    "created_at": "2026-11-28T20:26:52.655Z",
-    "p1_id": "41109944357",
-    "p2_id": "38118104339",
-    "template_id": 1573498,
-    "game_state": "Playing",
-    "current_turn": 5
-  },
-  {
     "game_id": "45796043",
     "created_at": "2026-11-28T20:26:53.282Z",
     "p1_id": "7992098821",

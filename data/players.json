@@ -901,7 +901,7 @@
     "last_opponent": "28867016"
   },
   "38118104339": {
-    "elo": 1042,
+    "elo": 1022,
     "missed_games": 0,
     "in_clan": false,
     "name": "ouchudied",
@@ -913,7 +913,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-11-28T20:26:52.655Z",
-    "last_opponent": "3346775331",
+    "last_opponent": "41109944357",
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
@@ -948,11 +948,11 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1022,
+    "elo": 1043,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
     "last_assigned_at": "2026-11-29T05:27:26.032Z",
-    "last_opponent": "8294358602"
+    "last_opponent": "38118104339"
   }
 }

@@ -28319,5 +28319,18 @@
     "template_id": 1594267,
     "finished_at": "2026-11-29T06:27:26.225Z",
     "note": "Declined"
+  },
+  {
+    "game_id": "45796042",
+    "created_at": "2026-11-28T20:26:52.655Z",
+    "p1_id": "41109944357",
+    "p2_id": "38118104339",
+    "winner_id": "41109944357",
+    "loser_id": "38118104339",
+    "finished_at": "2026-11-29T13:29:29.000Z",
+    "template_id": 1573498,
+    "elo_change": 21,
+    "elo_loss": 20,
+    "turns": 6
   }
 ]
