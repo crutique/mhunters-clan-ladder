@@ -173,11 +173,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1336,
+    "elo": 1340,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "95151481274",
-    "last_assigned_at": "2026-11-29T17:27:56.520Z"
+    "last_opponent": "4957355558",
+    "last_assigned_at": "2026-11-29T20:27:59.679Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -647,17 +647,17 @@
     "name": "polar",
     "elo": 1000,
     "game_cap": 2,
-    "missed_games": 9,
+    "missed_games": 10,
     "last_assigned_at": "2026-11-29T19:24:42.141Z",
-    "last_opponent": "38134282065",
-    "last_missed_at": "2026-09-09T21:41:39.000Z"
+    "last_opponent": "5118531774",
+    "last_missed_at": "2026-11-29T20:27:57.664Z"
   },
   "92121718880": {
     "name": "Francesco Avanzi",
     "elo": 1000,
     "game_cap": 2,
     "missed_games": 9,
-    "last_assigned_at": "2026-09-06T19:09:57.478Z",
+    "last_assigned_at": "2026-11-29T20:27:59.679Z",
     "last_opponent": "5118531774",
     "last_missed_at": "2026-09-09T21:41:39.000Z"
   },
@@ -756,7 +756,7 @@
     "game_cap": 2,
     "missed_games": 8,
     "last_assigned_at": "2026-11-29T19:24:42.141Z",
-    "last_opponent": "92121718880",
+    "last_opponent": "50144225272",
     "last_missed_at": "2026-09-09T21:41:39.000Z"
   },
   "89133991720": {
@@ -855,7 +855,7 @@
     "last_opponent": "88110265403"
   },
   "4957355558": {
-    "elo": 1068,
+    "elo": 1061,
     "missed_games": 0,
     "in_clan": false,
     "name": "tjerk",
@@ -867,7 +867,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-11-28T19:27:09.581Z",
-    "last_opponent": "94113453772"
+    "last_opponent": "88110265403"
   },
   "94113453772": {
     "elo": 1050,
