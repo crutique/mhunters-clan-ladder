@@ -114,10 +114,10 @@
     "name": "AyanM",
     "elo": 902,
     "game_cap": 2,
-    "missed_games": 0,
+    "missed_games": 2,
     "last_assigned_at": "2026-11-28T19:27:07.798Z",
-    "last_opponent": "7992098821",
-    "last_missed_at": "2026-07-04T17:03:42.000Z"
+    "last_opponent": "33160357416",
+    "last_missed_at": "2026-11-29T05:27:23.519Z"
   },
   "3591948853": {
     "name": "jdg5201",
@@ -214,7 +214,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "last_opponent": "41109944357",
-    "last_assigned_at": "2026-11-28T19:27:04.243Z",
+    "last_assigned_at": "2026-11-29T05:27:26.862Z",
     "last_missed_at": "2026-11-28T23:26:59.534Z"
   },
   "58134761580": {
@@ -444,8 +444,8 @@
     "elo": 1309,
     "game_cap": 3,
     "missed_games": 0,
-    "last_assigned_at": "2026-11-28T19:27:13.139Z",
-    "last_opponent": "8222729424"
+    "last_assigned_at": "2026-11-29T05:27:26.862Z",
+    "last_opponent": "3428471447"
   },
   "6411877352": {
     "name": "Kratos",
@@ -816,13 +816,13 @@
     "missed_games": 0,
     "in_clan": false,
     "guest": true,
-    "last_assigned_at": "2026-11-28T19:27:07.798Z",
+    "last_assigned_at": "2026-11-29T05:27:26.032Z",
     "clan": {
       "id": "962",
       "name": "Stackers",
       "icon_v": "626818011.png"
     },
-    "last_opponent": "1477223682"
+    "last_opponent": "3428471447"
   },
   "65112512029": {
     "elo": 959,
@@ -952,7 +952,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-11-28T20:26:52.655Z",
+    "last_assigned_at": "2026-11-29T05:27:26.032Z",
     "last_opponent": "8294358602"
   }
 }
