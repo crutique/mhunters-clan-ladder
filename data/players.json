@@ -158,10 +158,10 @@
     "name": "Woololo",
     "elo": 1000,
     "game_cap": 2,
-    "missed_games": 8,
+    "missed_games": 9,
     "last_assigned_at": "2026-11-29T19:24:47.045Z",
-    "last_opponent": "59127253198",
-    "last_missed_at": "2026-06-16T16:49:49.000Z"
+    "last_opponent": "64114468853",
+    "last_missed_at": "2026-11-30T06:29:26.841Z"
   },
   "79105823914": {
     "name": "krinid",
@@ -542,7 +542,7 @@
     "game_cap": 2,
     "missed_games": 9,
     "last_assigned_at": "2026-11-29T19:24:47.045Z",
-    "last_opponent": "29146480207",
+    "last_opponent": "4180490094",
     "last_missed_at": "2026-09-09T21:41:39.000Z"
   },
   "13128957162": {
