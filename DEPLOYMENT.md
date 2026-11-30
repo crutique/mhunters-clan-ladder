@@ -31,8 +31,8 @@ This system is designed to be "serverless", running entirely on GitHub Actions a
 -   `active_games.json`: Tracks running games.
 
 ### Workflows
--   `schedule.yml`: Controls how often the Matchmaker and Referee run (hourly at :17).
--   `relay.yml`: Starts `schedule.yml` once an hour. GitHub's own cron is best-effort and skips most hourly runs, so the relay keeps one run open ~5 hours, starts the engine hourly, then starts the next relay. Its own cron (every 3 hours) only restarts the chain if it breaks.
+-   `schedule.yml`: Controls how often the Matchmaker and Referee run (every 2 hours at :17). GitHub's cron is best-effort, so some runs are delayed or skipped; FORCE ENGINE RUN on the Actions page starts one immediately.
+-   Do not add always-on or self-restarting workflows (an earlier `relay.yml` did this). Norman's account was lost 13 days after it was added, and long idle jobs look like compute abuse to GitHub.
 
 ## 3. Branch & Deployment Workflow
 

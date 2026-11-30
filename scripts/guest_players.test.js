@@ -227,7 +227,7 @@ test('guests do not dilute the enrollment breaker or bypass empty-scrape protect
 });
 
 test('matchmaker fills guest slots up to cap and includes the guest in rank labels', async () => {
-    const run = sandbox('matchmaker.js', { 123: guest, 456: member, 789: { ...member, game_cap: 1 } });
+    const run = sandbox('matchmaker.js', { 123: guest, 456: { ...member, game_cap: 1 }, 789: { ...member, game_cap: 1 } });
     await run.exports.runMatchmaker();
     const guestGames = run.games.filter(([, participants]) => Array.from(participants, p => p.token).includes('123'));
     assert.equal(guestGames.length, 2, 'guest fills both slots, against two different opponents');
