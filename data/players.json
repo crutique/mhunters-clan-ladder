@@ -173,11 +173,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1340,
+    "elo": 1343,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "4957355558",
-    "last_assigned_at": "2026-11-29T20:27:59.679Z"
+    "last_opponent": "41109944357",
+    "last_assigned_at": "2026-11-30T21:23:02.854Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -328,7 +328,7 @@
     "elo": 1000,
     "game_cap": 2,
     "missed_games": 8,
-    "last_assigned_at": "2026-09-07T19:57:44.268Z",
+    "last_assigned_at": "2026-11-30T21:23:04.791Z",
     "last_opponent": "13151753517",
     "last_missed_at": "2026-09-10T21:37:27.000Z"
   },
@@ -337,7 +337,7 @@
     "elo": 1000,
     "game_cap": 2,
     "missed_games": 9,
-    "last_assigned_at": "2026-09-06T19:09:54.178Z",
+    "last_assigned_at": "2026-11-30T21:23:05.388Z",
     "last_opponent": "64114468853",
     "last_missed_at": "2026-09-09T21:41:39.000Z"
   },
@@ -409,7 +409,7 @@
     "elo": 1000,
     "game_cap": 2,
     "missed_games": 8,
-    "last_assigned_at": "2026-09-07T19:57:43.427Z",
+    "last_assigned_at": "2026-11-30T21:23:04.791Z",
     "last_opponent": "31104791368",
     "last_missed_at": "2026-09-10T21:37:27.000Z"
   },
@@ -441,11 +441,11 @@
   },
   "71155120841": {
     "name": "Ventura",
-    "elo": 1309,
+    "elo": 1311,
     "game_cap": 3,
     "missed_games": 0,
-    "last_assigned_at": "2026-11-29T05:27:26.862Z",
-    "last_opponent": "3428471447"
+    "last_assigned_at": "2026-11-30T21:23:04.189Z",
+    "last_opponent": "55103688501"
   },
   "6411877352": {
     "name": "Kratos",
@@ -567,10 +567,10 @@
     "name": "Gnoransa",
     "elo": 959,
     "game_cap": 2,
-    "missed_games": 9,
+    "missed_games": 10,
     "last_assigned_at": "2026-11-28T19:27:17.409Z",
-    "last_opponent": "8294358602",
-    "last_missed_at": "2026-09-06T19:09:58.000Z"
+    "last_opponent": "81138463364",
+    "last_missed_at": "2026-11-30T21:23:00.352Z"
   },
   "23105988432": {
     "name": "Socrates",
@@ -735,7 +735,7 @@
     "elo": 898,
     "game_cap": 2,
     "missed_games": 8,
-    "last_assigned_at": "2026-09-07T19:57:43.427Z",
+    "last_assigned_at": "2026-11-30T21:23:05.388Z",
     "last_opponent": "13130892902",
     "last_missed_at": "2026-09-10T21:37:27.000Z"
   },
@@ -796,7 +796,7 @@
     "missed_games": 5,
     "in_clan": true,
     "last_assigned_at": "2026-11-28T19:27:17.409Z",
-    "last_opponent": "4155523061",
+    "last_opponent": "4337497298",
     "last_missed_at": "2026-10-05T09:01:35.000Z"
   },
   "56114135921": {
@@ -866,7 +866,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-28T19:27:09.581Z",
+    "last_assigned_at": "2026-11-30T21:23:03.592Z",
     "last_opponent": "88110265403"
   },
   "94113453772": {
@@ -886,7 +886,7 @@
     "last_missed_at": "2026-11-28T22:26:52.258Z"
   },
   "7992098821": {
-    "elo": 1008,
+    "elo": 985,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -897,8 +897,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-28T22:26:53.639Z",
-    "last_opponent": "28867016"
+    "last_assigned_at": "2026-11-30T21:23:04.189Z",
+    "last_opponent": "55103688501"
   },
   "38118104339": {
     "elo": 1022,
@@ -917,7 +917,7 @@
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
-    "elo": 899,
+    "elo": 918,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -928,8 +928,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-28T22:26:53.639Z",
-    "last_opponent": "94113453772"
+    "last_assigned_at": "2026-11-30T21:23:02.854Z",
+    "last_opponent": "7992098821"
   },
   "57143563837": {
     "elo": 923,
@@ -948,11 +948,11 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1043,
+    "elo": 1037,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-11-29T17:27:56.520Z",
-    "last_opponent": "38118104339"
+    "last_assigned_at": "2026-11-30T21:23:03.592Z",
+    "last_opponent": "88110265403"
   }
 }
