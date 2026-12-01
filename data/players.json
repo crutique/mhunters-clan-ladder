@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1417,
+    "elo": 1399,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "38118104339",
-    "last_assigned_at": "2026-11-28T20:26:53.282Z"
+    "last_opponent": "7992098821",
+    "last_assigned_at": "2026-12-01T10:52:14.890Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -173,10 +173,10 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1343,
+    "elo": 1345,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "41109944357",
+    "last_opponent": "55103688501",
     "last_assigned_at": "2026-11-30T21:23:02.854Z"
   },
   "84143567121": {
@@ -886,7 +886,7 @@
     "last_missed_at": "2026-11-28T22:26:52.258Z"
   },
   "7992098821": {
-    "elo": 985,
+    "elo": 1017,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -897,8 +897,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-30T21:23:04.189Z",
-    "last_opponent": "55103688501"
+    "last_assigned_at": "2026-12-01T10:52:15.583Z",
+    "last_opponent": "3346775331"
   },
   "38118104339": {
     "elo": 1022,
@@ -917,7 +917,7 @@
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
-    "elo": 918,
+    "elo": 915,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -928,8 +928,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-11-30T21:23:02.854Z",
-    "last_opponent": "7992098821"
+    "last_assigned_at": "2026-12-01T10:52:15.583Z",
+    "last_opponent": "88110265403"
   },
   "57143563837": {
     "elo": 923,
