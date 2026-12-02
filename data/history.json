@@ -28450,5 +28450,159 @@
     "elo_change": 2,
     "elo_loss": 3,
     "turns": 2
+  },
+  {
+    "game_id": "45715439",
+    "created_at": "2026-11-17T05:56:53.000Z",
+    "p1_id": "56133341636",
+    "p2_id": "53134900057",
+    "winner_id": "53134900057",
+    "loser_id": "56133341636",
+    "finished_at": "2026-12-02T00:33:20.000Z",
+    "template_id": "1587198",
+    "elo_change": 7,
+    "elo_loss": 7,
+    "turns": 10
+  },
+  {
+    "game_id": "45742764",
+    "created_at": "2026-11-20T23:02:36.000Z",
+    "p1_id": "65112512029",
+    "p2_id": "9313400553",
+    "winner_id": "9313400553",
+    "loser_id": "65112512029",
+    "finished_at": "2026-12-01T23:46:10.000Z",
+    "template_id": "1594270",
+    "elo_change": 13,
+    "elo_loss": 25,
+    "turns": 14
+  },
+  {
+    "game_id": "45743848",
+    "created_at": "2026-11-21T04:03:15.000Z",
+    "p1_id": "56133341636",
+    "p2_id": "71155120841",
+    "winner_id": "71155120841",
+    "loser_id": "56133341636",
+    "finished_at": "2026-12-02T03:40:57.000Z",
+    "template_id": "1574451",
+    "elo_change": 2,
+    "elo_loss": 2,
+    "turns": 6
+  },
+  {
+    "game_id": "45795673",
+    "created_at": "2026-11-28T19:27:04.836Z",
+    "p1_id": "3346775331",
+    "p2_id": "1477223682",
+    "winner_id": "3346775331",
+    "loser_id": "1477223682",
+    "finished_at": "2026-12-01T13:40:13.000Z",
+    "template_id": 1579663,
+    "elo_change": 2,
+    "elo_loss": 5,
+    "turns": 11
+  },
+  {
+    "game_id": "45795676",
+    "created_at": "2026-11-28T19:27:06.615Z",
+    "p1_id": "4155523061",
+    "p2_id": "38118104339",
+    "winner_id": "38118104339",
+    "loser_id": "4155523061",
+    "finished_at": "2026-12-01T14:07:48.000Z",
+    "template_id": 1579663,
+    "elo_change": 6,
+    "elo_loss": 3,
+    "turns": 7
+  },
+  {
+    "game_id": "45795690",
+    "created_at": "2026-11-28T19:27:14.455Z",
+    "p1_id": "3346775331",
+    "p2_id": "1477223682",
+    "winner_id": "3346775331",
+    "loser_id": "1477223682",
+    "finished_at": "2026-12-02T08:41:15.000Z",
+    "template_id": 1579659,
+    "elo_change": 2,
+    "elo_loss": 4,
+    "turns": 10
+  },
+  {
+    "game_id": "45795691",
+    "created_at": "2026-11-28T19:27:15.044Z",
+    "p1_id": "64126464642",
+    "p2_id": "9482920905",
+    "template_id": 1573497,
+    "finished_at": "2026-12-02T10:47:53.733Z",
+    "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45795692",
+    "created_at": "2026-11-28T19:27:15.636Z",
+    "p1_id": "4471034885",
+    "p2_id": "44147840330",
+    "template_id": 1579663,
+    "finished_at": "2026-12-02T10:47:53.841Z",
+    "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45795693",
+    "created_at": "2026-11-28T19:27:16.227Z",
+    "p1_id": "20125423673",
+    "p2_id": "266160220",
+    "template_id": 1579657,
+    "finished_at": "2026-12-02T10:47:53.936Z",
+    "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45795694",
+    "created_at": "2026-11-28T19:27:16.817Z",
+    "p1_id": "4555082823",
+    "p2_id": "63114105399",
+    "template_id": 1579667,
+    "finished_at": "2026-12-02T10:47:54.060Z",
+    "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45795697",
+    "created_at": "2026-11-28T19:27:18.008Z",
+    "p1_id": "93159203503",
+    "p2_id": "9780712014",
+    "template_id": 1579665,
+    "finished_at": "2026-12-02T10:47:54.137Z",
+    "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45796747",
+    "created_at": "2026-11-28T22:26:54.219Z",
+    "p1_id": "4155523061",
+    "p2_id": "28867016",
+    "winner_id": "28867016",
+    "loser_id": "4155523061",
+    "finished_at": "2026-12-01T23:49:14.000Z",
+    "template_id": 1579660,
+    "elo_change": 1,
+    "elo_loss": 1,
+    "turns": 10
+  },
+  {
+    "game_id": "45798506",
+    "created_at": "2026-11-29T05:27:26.862Z",
+    "p1_id": "71155120841",
+    "p2_id": "8294358602",
+    "template_id": 1431579,
+    "finished_at": "2026-12-02T10:47:54.335Z",
+    "note": "Declined"
+  },
+  {
+    "game_id": "45802575",
+    "created_at": "2026-11-29T19:24:47.641Z",
+    "p1_id": "66141834893",
+    "p2_id": "52145547172",
+    "template_id": 1579656,
+    "finished_at": "2026-12-02T10:47:54.835Z",
+    "note": "Declined"
   }
 ]
