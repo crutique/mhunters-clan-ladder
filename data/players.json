@@ -442,7 +442,7 @@
   "71155120841": {
     "name": "Ventura",
     "elo": 1313,
-    "game_cap": 3,
+    "game_cap": 1,
     "missed_games": 0,
     "last_assigned_at": "2026-12-02T10:47:57.744Z",
     "last_opponent": "8294358602"
