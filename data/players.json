@@ -107,8 +107,8 @@
     "elo": 1412,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "88110265403",
-    "last_assigned_at": "2026-12-04T08:56:40.899Z"
+    "last_opponent": "65112512029",
+    "last_assigned_at": "2026-12-04T19:01:15.354Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -827,7 +827,7 @@
   },
   "65112512029": {
     "elo": 926,
-    "missed_games": 1,
+    "missed_games": 0,
     "in_clan": false,
     "name": "Loup Duk",
     "game_cap": 2,
@@ -837,9 +837,9 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-04T08:56:42.145Z",
-    "last_opponent": "4155523061",
-    "last_missed_at": "2026-12-04T08:56:39.423Z"
+    "last_assigned_at": "2026-12-04T19:01:14.600Z",
+    "last_opponent": "3346775331",
+    "last_missed_at": "2026-12-04T19:01:13.297Z"
   },
   "95151481274": {
     "elo": 1012,
@@ -857,7 +857,7 @@
     "last_opponent": "88110265403"
   },
   "4957355558": {
-    "elo": 1071,
+    "elo": 1088,
     "missed_games": 0,
     "in_clan": false,
     "name": "tjerk",
@@ -868,8 +868,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-04T08:56:42.145Z",
-    "last_opponent": "55103688501"
+    "last_assigned_at": "2026-12-04T19:01:15.354Z",
+    "last_opponent": "41109944357"
   },
   "94113453772": {
     "elo": 1050,
@@ -920,7 +920,7 @@
   },
   "55103688501": {
     "elo": 934,
-    "missed_games": 1,
+    "missed_games": 0,
     "in_clan": false,
     "name": "weus",
     "game_cap": 2,
@@ -951,11 +951,11 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1037,
+    "elo": 1019,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-11-30T21:23:03.592Z",
-    "last_opponent": "88110265403"
+    "last_assigned_at": "2026-12-04T19:01:14.600Z",
+    "last_opponent": "4957355558"
   }
 }
