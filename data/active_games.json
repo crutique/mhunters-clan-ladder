@@ -24,7 +24,7 @@
     "p2_id": "16127869941",
     "template_id": 1579662,
     "game_state": "Playing",
-    "current_turn": 2
+    "current_turn": 7
   },
   {
     "game_id": "45795677",
@@ -34,15 +34,6 @@
     "template_id": 1579665,
     "game_state": "Playing",
     "current_turn": 3
-  },
-  {
-    "game_id": "45795683",
-    "created_at": "2026-11-28T19:27:10.174Z",
-    "p1_id": "28867016",
-    "p2_id": "57143563837",
-    "template_id": 1579665,
-    "game_state": "Playing",
-    "current_turn": 4
   },
   {
     "game_id": "45798505",
@@ -60,7 +51,7 @@
     "p2_id": "38118104339",
     "template_id": 1574451,
     "game_state": "Playing",
-    "current_turn": 11
+    "current_turn": 12
   },
   {
     "game_id": "45810733",
@@ -69,7 +60,7 @@
     "p2_id": "71155120841",
     "template_id": 1587198,
     "game_state": "Playing",
-    "current_turn": 3
+    "current_turn": 4
   },
   {
     "game_id": "45821511",
@@ -86,15 +77,6 @@
     "p2_id": "4155523061",
     "template_id": 1573497,
     "game_state": "WaitingForPlayers"
-  },
-  {
-    "game_id": "45821514",
-    "created_at": "2026-12-02T10:47:57.744Z",
-    "p1_id": "28867016",
-    "p2_id": "71155120841",
-    "template_id": 1594271,
-    "game_state": "Playing",
-    "current_turn": 2
   },
   {
     "game_id": "45821517",
@@ -120,7 +102,7 @@
     "p2_id": "9313400553",
     "template_id": 1587200,
     "game_state": "Playing",
-    "current_turn": 7
+    "current_turn": 10
   },
   {
     "game_id": "45830123",
@@ -146,7 +128,7 @@
     "p2_id": "8222729424",
     "template_id": 1579665,
     "game_state": "Playing",
-    "current_turn": 2
+    "current_turn": 5
   },
   {
     "game_id": "45830129",
@@ -154,8 +136,8 @@
     "p1_id": "3346775331",
     "p2_id": "9313400553",
     "template_id": 1594271,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 0
   },
   {
     "game_id": "45835320",
@@ -163,7 +145,8 @@
     "p1_id": "71148639731",
     "p2_id": "79105823914",
     "template_id": 1579663,
-    "game_state": "WaitingForPlayers"
+    "game_state": "DistributingTerritories",
+    "current_turn": -1
   },
   {
     "game_id": "45835321",
@@ -172,7 +155,7 @@
     "p2_id": "4957355558",
     "template_id": 1594267,
     "game_state": "Playing",
-    "current_turn": 3
+    "current_turn": 4
   },
   {
     "game_id": "45835322",
@@ -196,13 +179,16 @@
     "created_at": "2026-12-04T19:01:14.600Z",
     "p1_id": "65112512029",
     "p2_id": "41109944357",
-    "template_id": 1579656
+    "template_id": 1579656,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45838834",
     "created_at": "2026-12-04T19:01:15.354Z",
     "p1_id": "4957355558",
     "p2_id": "3346775331",
-    "template_id": 1431579
+    "template_id": 1431579,
+    "game_state": "DistributingTerritories",
+    "current_turn": -1
   }
 ]

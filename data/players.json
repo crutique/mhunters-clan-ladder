@@ -17,10 +17,10 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1161,
+    "elo": 1139,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "4155523061",
+    "last_opponent": "71155120841",
     "last_assigned_at": "2026-12-02T10:47:57.744Z"
   },
   "81598466": {
@@ -442,11 +442,11 @@
   },
   "71155120841": {
     "name": "Ventura",
-    "elo": 1313,
+    "elo": 1319,
     "game_cap": 1,
     "missed_games": 0,
     "last_assigned_at": "2026-12-02T10:47:57.744Z",
-    "last_opponent": "8294358602"
+    "last_opponent": "28867016"
   },
   "6411877352": {
     "name": "Kratos",
@@ -935,7 +935,7 @@
     "last_missed_at": "2026-12-04T08:56:39.950Z"
   },
   "57143563837": {
-    "elo": 923,
+    "elo": 954,
     "missed_games": 0,
     "in_clan": false,
     "name": "slack",
@@ -947,7 +947,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-11-28T19:27:10.174Z",
-    "last_opponent": "53134900057"
+    "last_opponent": "28867016"
   },
   "41109944357": {
     "name": "seb",
