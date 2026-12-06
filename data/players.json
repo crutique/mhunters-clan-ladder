@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1412,
+    "elo": 1413,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "65112512029",
-    "last_assigned_at": "2026-12-04T19:01:15.354Z"
+    "last_opponent": "9313400553",
+    "last_assigned_at": "2026-12-06T03:12:55.914Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -237,10 +237,10 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 844,
+    "elo": 843,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "8222729424",
+    "last_opponent": "3346775331",
     "last_assigned_at": "2026-12-05T21:52:50.956Z",
     "last_missed_at": "2026-12-03T15:01:35.212Z"
   },
@@ -946,7 +946,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-05T21:52:50.956Z",
+    "last_assigned_at": "2026-12-06T03:12:55.914Z",
     "last_opponent": "16127869941"
   },
   "41109944357": {
