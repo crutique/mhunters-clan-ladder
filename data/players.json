@@ -241,7 +241,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "last_opponent": "3346775331",
-    "last_assigned_at": "2026-12-05T21:52:50.956Z",
+    "last_assigned_at": "2026-12-06T13:23:34.613Z",
     "last_missed_at": "2026-12-03T15:01:35.212Z"
   },
   "4543063534": {
@@ -812,7 +812,7 @@
   },
   "33160357416": {
     "name": "Marcus Aurelius",
-    "elo": 921,
+    "elo": 907,
     "game_cap": 1,
     "missed_games": 0,
     "in_clan": false,
@@ -823,10 +823,10 @@
       "name": "Stackers",
       "icon_v": "626818011.png"
     },
-    "last_opponent": "3428471447"
+    "last_opponent": "41109944357"
   },
   "65112512029": {
-    "elo": 926,
+    "elo": 953,
     "missed_games": 0,
     "in_clan": false,
     "name": "Loup Duk",
@@ -837,8 +837,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-04T19:01:14.600Z",
-    "last_opponent": "3346775331",
+    "last_assigned_at": "2026-12-06T13:23:34.613Z",
+    "last_opponent": "4957355558",
     "last_missed_at": "2026-12-04T19:01:13.297Z"
   },
   "95151481274": {
@@ -857,7 +857,7 @@
     "last_opponent": "88110265403"
   },
   "4957355558": {
-    "elo": 1088,
+    "elo": 1062,
     "missed_games": 0,
     "in_clan": false,
     "name": "tjerk",
@@ -868,8 +868,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-04T19:01:15.354Z",
-    "last_opponent": "41109944357"
+    "last_assigned_at": "2026-12-06T13:23:34.009Z",
+    "last_opponent": "65112512029"
   },
   "94113453772": {
     "elo": 1050,
@@ -951,11 +951,11 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1019,
+    "elo": 1033,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-04T19:01:14.600Z",
-    "last_opponent": "4957355558"
+    "last_assigned_at": "2026-12-06T13:23:34.009Z",
+    "last_opponent": "33160357416"
   }
 }
