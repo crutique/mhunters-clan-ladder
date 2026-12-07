@@ -17,11 +17,11 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1139,
+    "elo": 1147,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "71155120841",
-    "last_assigned_at": "2026-12-05T21:52:51.530Z"
+    "last_opponent": "1477223682",
+    "last_assigned_at": "2026-12-07T15:10:11.996Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -61,7 +61,7 @@
     "last_missed_at": "2026-11-01T09:15:08.000Z"
   },
   "1477223682": {
-    "elo": 1060,
+    "elo": 1046,
     "missed_games": 0,
     "in_clan": false,
     "name": "koning",
@@ -72,8 +72,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-05T21:52:50.248Z",
-    "last_opponent": "55103688501"
+    "last_assigned_at": "2026-12-07T15:10:12.722Z",
+    "last_opponent": "28867016"
   },
   "1822261234": {
     "name": "fifi",
@@ -165,11 +165,11 @@
   },
   "79105823914": {
     "name": "krinid",
-    "elo": 969,
+    "elo": 958,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "1477223682",
-    "last_assigned_at": "2026-12-04T08:56:41.582Z",
+    "last_opponent": "55103688501",
+    "last_assigned_at": "2026-12-07T15:10:11.996Z",
     "last_missed_at": "2026-12-04T08:56:39.725Z"
   },
   "88110265403": {
@@ -320,7 +320,7 @@
     "elo": 1023,
     "game_cap": 2,
     "missed_games": 9,
-    "last_assigned_at": "2026-09-13T10:16:18.040Z",
+    "last_assigned_at": "2026-12-07T15:10:13.320Z",
     "last_opponent": "8222729424",
     "last_missed_at": "2026-09-16T11:30:27.000Z"
   },
@@ -365,7 +365,7 @@
     "elo": 1000,
     "game_cap": 2,
     "missed_games": 9,
-    "last_assigned_at": "2026-09-07T19:57:44.268Z",
+    "last_assigned_at": "2026-12-07T15:10:13.320Z",
     "last_opponent": "7499140988",
     "last_missed_at": "2026-09-10T21:37:27.000Z"
   },
@@ -919,7 +919,7 @@
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
-    "elo": 923,
+    "elo": 941,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -930,8 +930,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-05T21:52:51.530Z",
-    "last_opponent": "1477223682",
+    "last_assigned_at": "2026-12-07T15:10:12.722Z",
+    "last_opponent": "79105823914",
     "last_missed_at": "2026-12-04T08:56:39.950Z"
   },
   "57143563837": {

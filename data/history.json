@@ -28965,5 +28965,31 @@
     "elo_change": 27,
     "elo_loss": 26,
     "turns": 6
+  },
+  {
+    "game_id": "45830123",
+    "created_at": "2026-12-03T15:01:36.919Z",
+    "p1_id": "79105823914",
+    "p2_id": "55103688501",
+    "winner_id": "55103688501",
+    "loser_id": "79105823914",
+    "finished_at": "2026-12-07T07:32:58.000Z",
+    "template_id": 1579661,
+    "elo_change": 18,
+    "elo_loss": 11,
+    "turns": 10
+  },
+  {
+    "game_id": "45846694",
+    "created_at": "2026-12-05T21:52:50.249Z",
+    "p1_id": "28867016",
+    "p2_id": "1477223682",
+    "winner_id": "28867016",
+    "loser_id": "1477223682",
+    "finished_at": "2026-12-07T10:33:20.000Z",
+    "template_id": 1573495,
+    "elo_change": 8,
+    "elo_loss": 14,
+    "turns": 8
   }
 ]
