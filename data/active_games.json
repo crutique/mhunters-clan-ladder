@@ -6,7 +6,7 @@
     "p2_id": "8294358602",
     "template_id": "1579665",
     "game_state": "Playing",
-    "current_turn": 10
+    "current_turn": 11
   },
   {
     "game_id": "45795674",
@@ -15,7 +15,7 @@
     "p2_id": "53134900057",
     "template_id": 1587200,
     "game_state": "Playing",
-    "current_turn": 10
+    "current_turn": 12
   },
   {
     "game_id": "45795677",
@@ -24,7 +24,7 @@
     "p2_id": "33160357416",
     "template_id": 1579665,
     "game_state": "Playing",
-    "current_turn": 4
+    "current_turn": 5
   },
   {
     "game_id": "45801811",
@@ -36,22 +36,13 @@
     "current_turn": 13
   },
   {
-    "game_id": "45810733",
-    "created_at": "2026-11-30T21:23:04.189Z",
-    "p1_id": "7992098821",
-    "p2_id": "71155120841",
-    "template_id": 1587198,
-    "game_state": "Playing",
-    "current_turn": 8
-  },
-  {
     "game_id": "45821511",
     "created_at": "2026-12-02T10:47:56.070Z",
     "p1_id": "1477223682",
     "p2_id": "56133341636",
     "template_id": 1587197,
     "game_state": "Playing",
-    "current_turn": 0
+    "current_turn": 1
   },
   {
     "game_id": "45821512",
@@ -60,7 +51,7 @@
     "p2_id": "4155523061",
     "template_id": 1573497,
     "game_state": "Playing",
-    "current_turn": 5
+    "current_turn": 6
   },
   {
     "game_id": "45821517",
@@ -69,7 +60,7 @@
     "p2_id": "56133341636",
     "template_id": 1587201,
     "game_state": "Playing",
-    "current_turn": 1
+    "current_turn": 3
   },
   {
     "game_id": "45821518",
@@ -96,7 +87,7 @@
     "p2_id": "8222729424",
     "template_id": 1579665,
     "game_state": "Playing",
-    "current_turn": 12
+    "current_turn": 13
   },
   {
     "game_id": "45835320",
@@ -104,8 +95,8 @@
     "p1_id": "71148639731",
     "p2_id": "79105823914",
     "template_id": 1579663,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 1
   },
   {
     "game_id": "45835323",
@@ -114,15 +105,7 @@
     "p2_id": "88110265403",
     "template_id": 1579661,
     "game_state": "Playing",
-    "current_turn": 2
-  },
-  {
-    "game_id": "45838833",
-    "created_at": "2026-12-04T19:01:14.600Z",
-    "p1_id": "65112512029",
-    "p2_id": "41109944357",
-    "template_id": 1579656,
-    "game_state": "WaitingForPlayers"
+    "current_turn": 4
   },
   {
     "game_id": "45838834",
@@ -140,7 +123,7 @@
     "p2_id": "9313400553",
     "template_id": 1573499,
     "game_state": "Playing",
-    "current_turn": 2
+    "current_turn": 4
   },
   {
     "game_id": "45846696",
@@ -149,7 +132,7 @@
     "p2_id": "55103688501",
     "template_id": 1573498,
     "game_state": "Playing",
-    "current_turn": 14
+    "current_turn": 19
   },
   {
     "game_id": "45846697",
@@ -166,7 +149,8 @@
     "p1_id": "3346775331",
     "p2_id": "57143563837",
     "template_id": 1579656,
-    "game_state": "WaitingForPlayers"
+    "game_state": "DistributingTerritories",
+    "current_turn": -1
   },
   {
     "game_id": "45850394",
@@ -178,32 +162,35 @@
     "current_turn": 0
   },
   {
-    "game_id": "45850395",
-    "created_at": "2026-12-06T13:23:34.613Z",
-    "p1_id": "65112512029",
-    "p2_id": "9313400553",
-    "template_id": 1594269,
-    "game_state": "WaitingForPlayers"
-  },
-  {
     "game_id": "45857853",
     "created_at": "2026-12-07T15:10:11.996Z",
     "p1_id": "79105823914",
     "p2_id": "28867016",
-    "template_id": 1431579
+    "template_id": 1431579,
+    "game_state": "Playing",
+    "current_turn": 0
   },
   {
     "game_id": "45857854",
     "created_at": "2026-12-07T15:10:12.722Z",
     "p1_id": "1477223682",
     "p2_id": "55103688501",
-    "template_id": 1579665
+    "template_id": 1579665,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45857855",
     "created_at": "2026-12-07T15:10:13.320Z",
     "p1_id": "4942304274",
     "p2_id": "13151753517",
-    "template_id": 1594271
+    "template_id": 1594271,
+    "game_state": "WaitingForPlayers"
+  },
+  {
+    "game_id": "45862377",
+    "created_at": "2026-12-08T05:00:01.090Z",
+    "p1_id": "41109944357",
+    "p2_id": "9313400553",
+    "template_id": 1573495
   }
 ]
