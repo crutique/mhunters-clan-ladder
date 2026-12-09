@@ -29122,5 +29122,44 @@
     "template_id": 1579665,
     "finished_at": "2026-12-08T18:12:53.206Z",
     "note": "Declined"
+  },
+  {
+    "game_id": "45830127",
+    "created_at": "2026-12-03T15:01:38.589Z",
+    "p1_id": "7992098821",
+    "p2_id": "8222729424",
+    "winner_id": "7992098821",
+    "loser_id": "8222729424",
+    "finished_at": "2026-12-08T20:59:02.000Z",
+    "template_id": 1579665,
+    "elo_change": 12,
+    "elo_loss": 7,
+    "turns": 13
+  },
+  {
+    "game_id": "45835323",
+    "created_at": "2026-12-04T08:56:43.273Z",
+    "p1_id": "4155523061",
+    "p2_id": "88110265403",
+    "winner_id": "88110265403",
+    "loser_id": "4155523061",
+    "finished_at": "2026-12-08T20:24:39.000Z",
+    "template_id": 1579661,
+    "elo_change": 1,
+    "elo_loss": 1,
+    "turns": 5
+  },
+  {
+    "game_id": "45846697",
+    "created_at": "2026-12-05T21:52:52.101Z",
+    "p1_id": "16127869941",
+    "p2_id": "8222729424",
+    "winner_id": "16127869941",
+    "loser_id": "8222729424",
+    "finished_at": "2026-12-08T20:59:58.000Z",
+    "template_id": 1594271,
+    "elo_change": 3,
+    "elo_loss": 3,
+    "turns": 6
   }
 ]

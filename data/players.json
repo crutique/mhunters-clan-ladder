@@ -148,11 +148,11 @@
   },
   "4155523061": {
     "name": "AGEHNT SMITH",
-    "elo": 734,
+    "elo": 733,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-08T18:12:55.728Z",
-    "last_opponent": "71155120841"
+    "last_assigned_at": "2026-12-09T03:43:23.812Z",
+    "last_opponent": "88110265403"
   },
   "4180490094": {
     "name": "Woololo",
@@ -174,11 +174,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1340,
+    "elo": 1341,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "38118104339",
-    "last_assigned_at": "2026-12-04T08:56:43.273Z"
+    "last_opponent": "4155523061",
+    "last_assigned_at": "2026-12-09T03:43:24.406Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -584,11 +584,11 @@
   },
   "16127869941": {
     "name": "gg",
-    "elo": 1186,
+    "elo": 1189,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-05T21:52:52.101Z",
-    "last_opponent": "57143563837"
+    "last_assigned_at": "2026-12-09T03:43:23.812Z",
+    "last_opponent": "8222729424"
   },
   "4353717389": {
     "name": "Krys",
@@ -673,11 +673,11 @@
   },
   "8222729424": {
     "name": "Al AssAff",
-    "elo": 888,
+    "elo": 878,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-05T21:52:52.101Z",
-    "last_opponent": "9313400553"
+    "last_assigned_at": "2026-12-09T03:43:23.023Z",
+    "last_opponent": "16127869941"
   },
   "88117806994": {
     "name": "RameurA",
@@ -888,7 +888,7 @@
     "last_missed_at": "2026-11-28T22:26:52.258Z"
   },
   "7992098821": {
-    "elo": 990,
+    "elo": 1002,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -899,8 +899,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-08T18:12:56.269Z",
-    "last_opponent": "71155120841"
+    "last_assigned_at": "2026-12-09T03:43:24.406Z",
+    "last_opponent": "8222729424"
   },
   "38118104339": {
     "elo": 1003,
