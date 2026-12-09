@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1415,
+    "elo": 1416,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "4957355558",
-    "last_assigned_at": "2026-12-08T18:12:57.892Z"
+    "last_opponent": "56133341636",
+    "last_assigned_at": "2026-12-09T17:53:21.905Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -174,11 +174,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1341,
+    "elo": 1343,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "4155523061",
-    "last_assigned_at": "2026-12-09T03:43:24.406Z"
+    "last_opponent": "7992098821",
+    "last_assigned_at": "2026-12-09T17:53:21.330Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -237,11 +237,11 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 836,
+    "elo": 851,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "57143563837",
-    "last_assigned_at": "2026-12-08T18:12:54.635Z",
+    "last_opponent": "41109944357",
+    "last_assigned_at": "2026-12-09T17:53:21.905Z",
     "last_missed_at": "2026-12-03T15:01:35.212Z"
   },
   "4543063534": {
@@ -459,11 +459,11 @@
   },
   "56133341636": {
     "name": "Bastian Pyornkrachzark",
-    "elo": 898,
+    "elo": 897,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-02T10:47:59.368Z",
-    "last_opponent": "71155120841"
+    "last_assigned_at": "2026-12-09T17:53:22.442Z",
+    "last_opponent": "3346775331"
   },
   "50127514525": {
     "name": "toont3",
@@ -888,7 +888,7 @@
     "last_missed_at": "2026-11-28T22:26:52.258Z"
   },
   "7992098821": {
-    "elo": 1002,
+    "elo": 998,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -899,8 +899,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-09T03:43:24.406Z",
-    "last_opponent": "8222729424"
+    "last_assigned_at": "2026-12-09T17:53:22.442Z",
+    "last_opponent": "88110265403"
   },
   "38118104339": {
     "elo": 1003,
@@ -920,7 +920,7 @@
   },
   "55103688501": {
     "elo": 934,
-    "missed_games": 1,
+    "missed_games": 0,
     "in_clan": false,
     "name": "weus",
     "game_cap": 2,
@@ -951,11 +951,11 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1033,
+    "elo": 1004,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-08T05:00:01.090Z",
-    "last_opponent": "65112512029"
+    "last_assigned_at": "2026-12-09T17:53:21.330Z",
+    "last_opponent": "9313400553"
   }
 }
