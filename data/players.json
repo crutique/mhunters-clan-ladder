@@ -17,11 +17,11 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1152,
+    "elo": 1158,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "55103688501",
-    "last_assigned_at": "2026-12-08T18:12:57.353Z"
+    "last_opponent": "38118104339",
+    "last_assigned_at": "2026-12-10T07:36:43.456Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -56,7 +56,7 @@
     "elo": 1017,
     "game_cap": 2,
     "missed_games": 4,
-    "last_assigned_at": "2026-10-29T02:26:42.117Z",
+    "last_assigned_at": "2026-12-10T07:36:44.538Z",
     "last_opponent": "71148639731",
     "last_missed_at": "2026-11-01T09:15:08.000Z"
   },
@@ -174,11 +174,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1343,
+    "elo": 1344,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "7992098821",
-    "last_assigned_at": "2026-12-09T17:53:21.330Z"
+    "last_opponent": "8222729424",
+    "last_assigned_at": "2026-12-10T07:36:43.990Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -250,7 +250,7 @@
     "game_cap": 1,
     "missed_games": 6,
     "last_opponent": "3346775331",
-    "last_assigned_at": "2026-09-30T06:42:02.602Z",
+    "last_assigned_at": "2026-12-10T07:36:44.538Z",
     "last_missed_at": "2026-10-03T12:32:56.000Z"
   },
   "51156980238": {
@@ -673,11 +673,11 @@
   },
   "8222729424": {
     "name": "Al AssAff",
-    "elo": 878,
+    "elo": 877,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-09T03:43:23.023Z",
-    "last_opponent": "16127869941"
+    "last_assigned_at": "2026-12-10T07:36:43.456Z",
+    "last_opponent": "88110265403"
   },
   "88117806994": {
     "name": "RameurA",
@@ -708,11 +708,11 @@
   },
   "53134900057": {
     "name": "extelon",
-    "elo": 1021,
+    "elo": 1030,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-08T18:12:56.269Z",
-    "last_opponent": "95151481274",
+    "last_assigned_at": "2026-12-10T07:36:43.990Z",
+    "last_opponent": "7992098821",
     "in_clan": false,
     "departed_at": "2026-07-09T17:55:01.762Z",
     "guest": true,
@@ -888,7 +888,7 @@
     "last_missed_at": "2026-11-28T22:26:52.258Z"
   },
   "7992098821": {
-    "elo": 998,
+    "elo": 983,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -900,10 +900,10 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-09T17:53:22.442Z",
-    "last_opponent": "88110265403"
+    "last_opponent": "53134900057"
   },
   "38118104339": {
-    "elo": 1003,
+    "elo": 992,
     "missed_games": 0,
     "in_clan": false,
     "name": "ouchudied",
@@ -914,8 +914,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-08T18:12:57.353Z",
-    "last_opponent": "88110265403",
+    "last_assigned_at": "2026-12-10T07:36:42.818Z",
+    "last_opponent": "28867016",
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
