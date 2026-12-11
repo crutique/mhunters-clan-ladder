@@ -17,11 +17,11 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1158,
+    "elo": 1163,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "38118104339",
-    "last_assigned_at": "2026-12-10T07:36:43.456Z"
+    "last_opponent": "79105823914",
+    "last_assigned_at": "2026-12-11T18:05:06.876Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -107,8 +107,8 @@
     "elo": 1400,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "9313400553",
-    "last_assigned_at": "2026-12-11T01:31:06.861Z"
+    "last_opponent": "71148639731",
+    "last_assigned_at": "2026-12-11T18:05:07.555Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -165,20 +165,20 @@
   },
   "79105823914": {
     "name": "krinid",
-    "elo": 954,
+    "elo": 949,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "71148639731",
-    "last_assigned_at": "2026-12-11T01:31:05.736Z",
+    "last_opponent": "28867016",
+    "last_assigned_at": "2026-12-11T18:05:08.129Z",
     "last_missed_at": "2026-12-04T08:56:39.725Z"
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1344,
+    "elo": 1347,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "8222729424",
-    "last_assigned_at": "2026-12-10T07:36:43.990Z"
+    "last_opponent": "53134900057",
+    "last_assigned_at": "2026-12-11T18:05:07.555Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -436,9 +436,10 @@
     "name": "Nick",
     "elo": 1177,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_assigned_at": "2026-12-11T01:31:06.861Z",
-    "last_opponent": "79105823914"
+    "missed_games": 1,
+    "last_assigned_at": "2026-12-11T18:05:06.876Z",
+    "last_opponent": "3346775331",
+    "last_missed_at": "2026-12-11T18:05:05.860Z"
   },
   "71155120841": {
     "name": "Ventura",
@@ -708,11 +709,11 @@
   },
   "53134900057": {
     "name": "extelon",
-    "elo": 1030,
+    "elo": 1027,
     "game_cap": 2,
     "missed_games": 0,
     "last_assigned_at": "2026-12-10T07:36:43.990Z",
-    "last_opponent": "7992098821",
+    "last_opponent": "88110265403",
     "in_clan": false,
     "departed_at": "2026-07-09T17:55:01.762Z",
     "guest": true,
@@ -899,7 +900,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-09T17:53:22.442Z",
+    "last_assigned_at": "2026-12-11T18:05:08.129Z",
     "last_opponent": "53134900057"
   },
   "38118104339": {
