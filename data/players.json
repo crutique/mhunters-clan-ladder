@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1400,
+    "elo": 1408,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "71148639731",
-    "last_assigned_at": "2026-12-11T18:05:07.555Z"
+    "last_opponent": "88110265403",
+    "last_assigned_at": "2026-12-12T09:29:43.236Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -174,10 +174,10 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1347,
+    "elo": 1339,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "53134900057",
+    "last_opponent": "3346775331",
     "last_assigned_at": "2026-12-11T18:05:07.555Z"
   },
   "84143567121": {
@@ -436,7 +436,7 @@
     "name": "Nick",
     "elo": 1177,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_assigned_at": "2026-12-11T18:05:06.876Z",
     "last_opponent": "3346775331",
     "last_missed_at": "2026-12-11T18:05:05.860Z"
@@ -712,7 +712,7 @@
     "elo": 1027,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-10T07:36:43.990Z",
+    "last_assigned_at": "2026-12-12T09:29:43.236Z",
     "last_opponent": "88110265403",
     "in_clan": false,
     "departed_at": "2026-07-09T17:55:01.762Z",
