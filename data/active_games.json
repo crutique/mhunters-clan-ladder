@@ -6,7 +6,7 @@
     "p2_id": "8294358602",
     "template_id": "1579665",
     "game_state": "Playing",
-    "current_turn": 16
+    "current_turn": 17
   },
   {
     "game_id": "45821511",
@@ -15,7 +15,7 @@
     "p2_id": "56133341636",
     "template_id": 1587197,
     "game_state": "Playing",
-    "current_turn": 6
+    "current_turn": 7
   },
   {
     "game_id": "45821518",
@@ -33,16 +33,7 @@
     "p2_id": "9313400553",
     "template_id": 1587197,
     "game_state": "Playing",
-    "current_turn": 14
-  },
-  {
-    "game_id": "45866156",
-    "created_at": "2026-12-08T18:12:55.183Z",
-    "p1_id": "57143563837",
-    "p2_id": "71155120841",
-    "template_id": 1579667,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "current_turn": 15
   },
   {
     "game_id": "45869377",
@@ -60,7 +51,7 @@
     "p2_id": "56133341636",
     "template_id": 1431579,
     "game_state": "Playing",
-    "current_turn": 2
+    "current_turn": 4
   },
   {
     "game_id": "45877243",
@@ -69,7 +60,7 @@
     "p2_id": "38118104339",
     "template_id": 1587198,
     "game_state": "Playing",
-    "current_turn": 4
+    "current_turn": 10
   },
   {
     "game_id": "45877244",
@@ -78,16 +69,7 @@
     "p2_id": "8222729424",
     "template_id": 1579662,
     "game_state": "Playing",
-    "current_turn": 8
-  },
-  {
-    "game_id": "45883362",
-    "created_at": "2026-12-11T01:31:05.077Z",
-    "p1_id": "3346775331",
-    "p2_id": "4155523061",
-    "template_id": 1574451,
-    "game_state": "Playing",
-    "current_turn": 3
+    "current_turn": 12
   },
   {
     "game_id": "45883363",
@@ -114,7 +96,7 @@
     "p2_id": "1477223682",
     "template_id": 1579663,
     "game_state": "Playing",
-    "current_turn": 1
+    "current_turn": 2
   },
   {
     "game_id": "45887871",
@@ -126,61 +108,71 @@
     "current_turn": -1
   },
   {
-    "game_id": "45892055",
-    "created_at": "2026-12-12T09:29:43.236Z",
-    "p1_id": "53134900057",
-    "p2_id": "3346775331",
-    "template_id": 1573498,
-    "game_state": "Playing",
-    "current_turn": 2
-  },
-  {
-    "game_id": "45897079",
-    "created_at": "2026-12-13T01:59:43.430Z",
-    "p1_id": "55103688501",
-    "p2_id": "41109944357",
-    "template_id": 1587201,
-    "game_state": "Playing",
-    "current_turn": 3
-  },
-  {
-    "game_id": "45897080",
-    "created_at": "2026-12-13T01:59:44.033Z",
-    "p1_id": "88110265403",
-    "p2_id": "4957355558",
-    "template_id": 1573499,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
-  },
-  {
-    "game_id": "45897082",
-    "created_at": "2026-12-13T01:59:44.577Z",
-    "p1_id": "55103688501",
-    "p2_id": "71148639731",
-    "template_id": 1573499,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
-  },
-  {
     "game_id": "45897083",
     "created_at": "2026-12-13T01:59:45.198Z",
     "p1_id": "88110265403",
     "p2_id": "38118104339",
     "template_id": 1579659,
-    "game_state": "WaitingForPlayers"
+    "game_state": "DistributingTerritories",
+    "current_turn": -1
   },
   {
     "game_id": "45900346",
     "created_at": "2026-12-13T15:55:37.670Z",
     "p1_id": "33160357416",
     "p2_id": "4957355558",
-    "template_id": 1579656
+    "template_id": 1579656,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45900348",
     "created_at": "2026-12-13T15:55:38.478Z",
     "p1_id": "41109944357",
     "p2_id": "71148639731",
-    "template_id": 1573497
+    "template_id": 1573497,
+    "game_state": "Playing",
+    "current_turn": 2
+  },
+  {
+    "game_id": "45904983",
+    "created_at": "2026-12-14T06:24:50.441Z",
+    "p1_id": "55103688501",
+    "p2_id": "3346775331",
+    "template_id": 1579663
+  },
+  {
+    "game_id": "45904984",
+    "created_at": "2026-12-14T06:24:51.118Z",
+    "p1_id": "28867016",
+    "p2_id": "3346775331",
+    "template_id": 1594269
+  },
+  {
+    "game_id": "45904985",
+    "created_at": "2026-12-14T06:24:51.673Z",
+    "p1_id": "71148639731",
+    "p2_id": "57143563837",
+    "template_id": 1579662
+  },
+  {
+    "game_id": "45904986",
+    "created_at": "2026-12-14T06:24:52.229Z",
+    "p1_id": "71155120841",
+    "p2_id": "88110265403",
+    "template_id": 1594267
+  },
+  {
+    "game_id": "45904987",
+    "created_at": "2026-12-14T06:24:52.787Z",
+    "p1_id": "55103688501",
+    "p2_id": "53134900057",
+    "template_id": 1579665
+  },
+  {
+    "game_id": "45904988",
+    "created_at": "2026-12-14T06:24:53.351Z",
+    "p1_id": "41109944357",
+    "p2_id": "4957355558",
+    "template_id": 1579657
   }
 ]
