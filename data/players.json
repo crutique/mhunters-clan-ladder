@@ -940,7 +940,7 @@
     "missed_games": 0,
     "in_clan": false,
     "name": "slack",
-    "game_cap": 2,
+    "game_cap": 0,
     "guest": true,
     "clan": {
       "id": "671",
