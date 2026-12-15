@@ -29557,5 +29557,83 @@
     "elo_change": 3,
     "elo_loss": 5,
     "turns": 6
+  },
+  {
+    "game_id": "45866155",
+    "created_at": "2026-12-08T18:12:54.635Z",
+    "p1_id": "95151481274",
+    "p2_id": "9313400553",
+    "winner_id": "95151481274",
+    "loser_id": "9313400553",
+    "finished_at": "2026-12-14T15:00:04.000Z",
+    "template_id": 1587197,
+    "elo_change": 9,
+    "elo_loss": 5,
+    "turns": 17
+  },
+  {
+    "game_id": "45877243",
+    "created_at": "2026-12-10T07:36:42.818Z",
+    "p1_id": "8222729424",
+    "p2_id": "38118104339",
+    "winner_id": "38118104339",
+    "loser_id": "8222729424",
+    "finished_at": "2026-12-14T19:21:46.000Z",
+    "template_id": 1587198,
+    "elo_change": 11,
+    "elo_loss": 6,
+    "turns": 12
+  },
+  {
+    "game_id": "45877244",
+    "created_at": "2026-12-10T07:36:43.456Z",
+    "p1_id": "28867016",
+    "p2_id": "8222729424",
+    "winner_id": "28867016",
+    "loser_id": "8222729424",
+    "finished_at": "2026-12-14T23:31:46.000Z",
+    "template_id": 1579662,
+    "elo_change": 3,
+    "elo_loss": 3,
+    "turns": 15
+  },
+  {
+    "game_id": "45883364",
+    "created_at": "2026-12-11T01:31:06.298Z",
+    "p1_id": "95151481274",
+    "p2_id": "57143563837",
+    "winner_id": "95151481274",
+    "loser_id": "57143563837",
+    "finished_at": "2026-12-15T03:20:42.000Z",
+    "template_id": 1587201,
+    "elo_change": 13,
+    "elo_loss": 13,
+    "turns": -1
+  },
+  {
+    "game_id": "45883366",
+    "created_at": "2026-12-11T01:31:07.422Z",
+    "p1_id": "9313400553",
+    "p2_id": "1477223682",
+    "winner_id": "1477223682",
+    "loser_id": "9313400553",
+    "finished_at": "2026-12-14T23:43:14.000Z",
+    "template_id": 1579663,
+    "elo_change": 8,
+    "elo_loss": 5,
+    "turns": 7
+  },
+  {
+    "game_id": "45904984",
+    "created_at": "2026-12-14T06:24:51.118Z",
+    "p1_id": "28867016",
+    "p2_id": "3346775331",
+    "winner_id": "3346775331",
+    "loser_id": "28867016",
+    "finished_at": "2026-12-14T17:56:19.000Z",
+    "template_id": 1594269,
+    "elo_change": 4,
+    "elo_loss": 4,
+    "turns": 8
   }
 ]
