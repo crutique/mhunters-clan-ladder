@@ -17,11 +17,11 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1159,
+    "elo": 1166,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "3346775331",
-    "last_assigned_at": "2026-12-15T05:00:31.975Z"
+    "last_opponent": "95151481274",
+    "last_assigned_at": "2026-12-16T02:15:43.101Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1414,
+    "elo": 1415,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "28867016",
-    "last_assigned_at": "2026-12-15T05:00:31.418Z"
+    "last_opponent": "55103688501",
+    "last_assigned_at": "2026-12-16T02:15:44.259Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -174,11 +174,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1305,
+    "elo": 1315,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "4957355558",
-    "last_assigned_at": "2026-12-14T06:24:52.229Z"
+    "last_opponent": "71155120841",
+    "last_assigned_at": "2026-12-16T02:15:43.101Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -211,11 +211,11 @@
   },
   "8294358602": {
     "name": "Wolkenstern",
-    "elo": 1027,
+    "elo": 1048,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "71155120841",
-    "last_assigned_at": "2026-12-02T10:47:59.907Z",
+    "last_opponent": "16127869941",
+    "last_assigned_at": "2026-12-16T02:15:43.640Z",
     "last_missed_at": "2026-12-02T10:47:54.335Z"
   },
   "58134761580": {
@@ -239,10 +239,10 @@
     "name": "Word Walker",
     "elo": 840,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_opponent": "1477223682",
-    "last_assigned_at": "2026-12-15T05:00:30.292Z",
-    "last_missed_at": "2026-12-03T15:01:35.212Z"
+    "missed_games": 1,
+    "last_opponent": "8222729424",
+    "last_assigned_at": "2026-12-16T02:15:44.805Z",
+    "last_missed_at": "2026-12-16T02:15:41.447Z"
   },
   "4543063534": {
     "name": "Farah♦",
@@ -443,11 +443,11 @@
   },
   "71155120841": {
     "name": "Ventura",
-    "elo": 1305,
+    "elo": 1295,
     "game_cap": 1,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-14T06:24:52.229Z",
-    "last_opponent": "57143563837"
+    "last_assigned_at": "2026-12-16T02:15:44.259Z",
+    "last_opponent": "88110265403"
   },
   "6411877352": {
     "name": "Kratos",
@@ -585,11 +585,11 @@
   },
   "16127869941": {
     "name": "gg",
-    "elo": 1189,
+    "elo": 1175,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-09T03:43:23.812Z",
-    "last_opponent": "8222729424"
+    "last_assigned_at": "2026-12-16T02:15:42.510Z",
+    "last_opponent": "8294358602"
   },
   "4353717389": {
     "name": "Krys",
@@ -677,8 +677,8 @@
     "elo": 868,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-15T05:00:30.851Z",
-    "last_opponent": "28867016"
+    "last_assigned_at": "2026-12-16T02:15:43.640Z",
+    "last_opponent": "9313400553"
   },
   "88117806994": {
     "name": "RameurA",
@@ -843,7 +843,7 @@
     "last_missed_at": "2026-12-08T05:00:00.154Z"
   },
   "95151481274": {
-    "elo": 1070,
+    "elo": 1057,
     "missed_games": 0,
     "in_clan": false,
     "name": "rivancaleb",
@@ -854,8 +854,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-15T05:00:30.851Z",
-    "last_opponent": "57143563837"
+    "last_assigned_at": "2026-12-16T02:15:42.510Z",
+    "last_opponent": "28867016"
   },
   "4957355558": {
     "elo": 1078,
@@ -920,7 +920,7 @@
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
-    "elo": 895,
+    "elo": 894,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -931,8 +931,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-14T06:24:52.787Z",
-    "last_opponent": "71148639731",
+    "last_assigned_at": "2026-12-16T02:15:44.805Z",
+    "last_opponent": "3346775331",
     "last_missed_at": "2026-12-08T18:12:53.206Z"
   },
   "57143563837": {
