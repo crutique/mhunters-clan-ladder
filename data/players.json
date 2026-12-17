@@ -436,7 +436,7 @@
     "name": "Nick",
     "elo": 1179,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_assigned_at": "2026-12-17T10:55:59.599Z",
     "last_opponent": "28867016",
     "last_missed_at": "2026-12-17T10:55:58.162Z"
@@ -921,7 +921,7 @@
   },
   "55103688501": {
     "elo": 884,
-    "missed_games": 1,
+    "missed_games": 0,
     "in_clan": false,
     "name": "weus",
     "game_cap": 2,
