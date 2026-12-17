@@ -174,10 +174,10 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1321,
+    "elo": 1308,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "28867016",
+    "last_opponent": "41109944357",
     "last_assigned_at": "2026-12-17T02:20:54.717Z"
   },
   "84143567121": {
@@ -904,7 +904,7 @@
     "last_opponent": "79105823914"
   },
   "38118104339": {
-    "elo": 1018,
+    "elo": 1048,
     "missed_games": 0,
     "in_clan": false,
     "name": "ouchudied",
@@ -915,8 +915,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-15T05:00:31.418Z",
-    "last_opponent": "8222729424",
+    "last_assigned_at": "2026-12-17T22:00:08.739Z",
+    "last_opponent": "88110265403",
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
@@ -953,12 +953,12 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1081,
+    "elo": 1073,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-17T02:20:54.717Z",
-    "last_opponent": "71148639731"
+    "last_assigned_at": "2026-12-17T22:00:08.739Z",
+    "last_opponent": "88110265403"
   },
   "8037826028": {
     "name": "iliadaset",
