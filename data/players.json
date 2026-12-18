@@ -622,10 +622,10 @@
     "name": "Blacksmith",
     "elo": 1000,
     "game_cap": 2,
-    "missed_games": 9,
+    "missed_games": 10,
     "last_assigned_at": "2026-12-15T05:00:32.546Z",
-    "last_opponent": "79105823914",
-    "last_missed_at": "2026-09-24T22:23:14.000Z"
+    "last_opponent": "9780712014",
+    "last_missed_at": "2026-12-18T08:08:40.693Z"
   },
   "7337119889": {
     "name": "Renegade",
@@ -665,11 +665,11 @@
   },
   "99110844848": {
     "name": "CrypticNeo1",
-    "elo": 901,
+    "elo": 891,
     "game_cap": 2,
-    "missed_games": 4,
+    "missed_games": 0,
     "last_assigned_at": "2026-12-17T10:56:01.204Z",
-    "last_opponent": "6411877352",
+    "last_opponent": "55103688501",
     "last_missed_at": "2026-11-05T10:51:30.000Z"
   },
   "8222729424": {
@@ -704,7 +704,7 @@
     "game_cap": 2,
     "missed_games": 2,
     "last_assigned_at": "2026-12-15T05:00:32.546Z",
-    "last_opponent": "93159203503",
+    "last_opponent": "89114164339",
     "last_missed_at": "2026-11-09T17:22:24.000Z"
   },
   "53134900057": {
@@ -920,7 +920,7 @@
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
-    "elo": 884,
+    "elo": 900,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -932,7 +932,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-17T10:56:01.204Z",
-    "last_opponent": "28867016",
+    "last_opponent": "99110844848",
     "last_missed_at": "2026-12-17T10:55:58.019Z"
   },
   "57143563837": {
