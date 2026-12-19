@@ -889,7 +889,7 @@
     "last_missed_at": "2026-12-13T15:55:36.509Z"
   },
   "7992098821": {
-    "elo": 944,
+    "elo": 964,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -901,7 +901,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-19T18:22:39.754Z",
-    "last_opponent": "9313400553"
+    "last_opponent": "41109944357"
   },
   "38118104339": {
     "elo": 1048,
@@ -953,12 +953,12 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1055,
+    "elo": 1032,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
     "last_assigned_at": "2026-12-19T18:22:39.754Z",
-    "last_opponent": "4957355558"
+    "last_opponent": "7992098821"
   },
   "8037826028": {
     "name": "iliadaset",
