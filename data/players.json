@@ -239,10 +239,10 @@
     "name": "Word Walker",
     "elo": 824,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_opponent": "4155523061",
-    "last_assigned_at": "2026-12-19T14:06:39.939Z",
-    "last_missed_at": "2026-12-17T02:20:53.722Z"
+    "missed_games": 1,
+    "last_opponent": "7992098821",
+    "last_assigned_at": "2026-12-19T18:22:40.865Z",
+    "last_missed_at": "2026-12-19T18:22:38.918Z"
   },
   "4543063534": {
     "name": "Farah♦",
@@ -858,7 +858,7 @@
     "last_opponent": "28867016"
   },
   "4957355558": {
-    "elo": 1078,
+    "elo": 1095,
     "missed_games": 0,
     "in_clan": false,
     "name": "tjerk",
@@ -869,8 +869,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-14T06:24:53.351Z",
-    "last_opponent": "88110265403"
+    "last_assigned_at": "2026-12-19T18:22:40.322Z",
+    "last_opponent": "41109944357"
   },
   "94113453772": {
     "elo": 1050,
@@ -900,8 +900,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-19T14:06:39.939Z",
-    "last_opponent": "55103688501"
+    "last_assigned_at": "2026-12-19T18:22:39.754Z",
+    "last_opponent": "9313400553"
   },
   "38118104339": {
     "elo": 1048,
@@ -920,7 +920,7 @@
     "last_missed_at": "2026-11-28T20:26:50.778Z"
   },
   "55103688501": {
-    "elo": 917,
+    "elo": 935,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -931,8 +931,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-19T14:06:40.687Z",
-    "last_opponent": "7992098821",
+    "last_assigned_at": "2026-12-19T18:22:40.322Z",
+    "last_opponent": "8037826028",
     "last_missed_at": "2026-12-18T20:29:58.893Z"
   },
   "57143563837": {
@@ -953,19 +953,20 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1073,
+    "elo": 1055,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-17T22:00:08.739Z",
-    "last_opponent": "88110265403"
+    "last_assigned_at": "2026-12-19T18:22:39.754Z",
+    "last_opponent": "4957355558"
   },
   "8037826028": {
     "name": "iliadaset",
-    "elo": 1000,
+    "elo": 975,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-16T13:29:00.390Z"
+    "last_assigned_at": "2026-12-19T18:22:40.865Z",
+    "last_opponent": "55103688501"
   }
 }
