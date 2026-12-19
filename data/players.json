@@ -148,11 +148,11 @@
   },
   "4155523061": {
     "name": "AGEHNT SMITH",
-    "elo": 749,
+    "elo": 761,
     "game_cap": 2,
     "missed_games": 0,
     "last_assigned_at": "2026-12-15T05:00:30.292Z",
-    "last_opponent": "16127869941"
+    "last_opponent": "9313400553"
   },
   "4180490094": {
     "name": "Woololo",
@@ -237,10 +237,10 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 836,
+    "elo": 824,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "99110844848",
+    "last_opponent": "4155523061",
     "last_assigned_at": "2026-12-19T01:15:59.306Z",
     "last_missed_at": "2026-12-17T02:20:53.722Z"
   },
@@ -436,7 +436,7 @@
     "name": "Nick",
     "elo": 1184,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_assigned_at": "2026-12-19T01:15:59.306Z",
     "last_opponent": "1477223682",
     "last_missed_at": "2026-12-19T01:15:58.184Z"
