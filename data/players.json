@@ -239,7 +239,7 @@
     "name": "Word Walker",
     "elo": 824,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_opponent": "7992098821",
     "last_assigned_at": "2026-12-19T18:22:40.865Z",
     "last_missed_at": "2026-12-19T18:22:38.918Z"
@@ -641,7 +641,7 @@
     "elo": 1000,
     "game_cap": 2,
     "missed_games": 8,
-    "last_assigned_at": "2026-09-23T23:41:01.163Z",
+    "last_assigned_at": "2026-12-20T17:16:17.809Z",
     "last_opponent": "71155120841",
     "last_missed_at": "2026-09-27T01:26:08.000Z"
   },
@@ -900,7 +900,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-19T18:22:39.754Z",
+    "last_assigned_at": "2026-12-20T17:16:17.809Z",
     "last_opponent": "41109944357"
   },
   "38118104339": {

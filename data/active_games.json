@@ -131,8 +131,8 @@
     "p1_id": "9313400553",
     "p2_id": "71148639731",
     "template_id": 1579659,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 3
   },
   {
     "game_id": "45940317",
@@ -176,7 +176,14 @@
     "p1_id": "9313400553",
     "p2_id": "8037826028",
     "template_id": 1579660,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 0
+  },
+  {
+    "game_id": "45950887",
+    "created_at": "2026-12-20T17:16:17.809Z",
+    "p1_id": "7992098821",
+    "p2_id": "44134229332",
+    "template_id": 1579659
   }
 ]
