@@ -237,11 +237,11 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 824,
+    "elo": 822,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "7992098821",
-    "last_assigned_at": "2026-12-19T18:22:40.865Z",
+    "last_opponent": "71148639731",
+    "last_assigned_at": "2026-12-20T21:31:18.796Z",
     "last_missed_at": "2026-12-19T18:22:38.918Z"
   },
   "4543063534": {
@@ -434,11 +434,11 @@
   },
   "71148639731": {
     "name": "Nick",
-    "elo": 1184,
+    "elo": 1186,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-19T01:15:59.306Z",
-    "last_opponent": "1477223682",
+    "last_assigned_at": "2026-12-20T21:31:19.525Z",
+    "last_opponent": "9313400553",
     "last_missed_at": "2026-12-19T01:15:58.184Z"
   },
   "71155120841": {
@@ -900,7 +900,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-20T17:16:17.809Z",
+    "last_assigned_at": "2026-12-20T21:31:19.525Z",
     "last_opponent": "41109944357"
   },
   "38118104339": {
@@ -957,7 +957,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-19T18:22:39.754Z",
+    "last_assigned_at": "2026-12-20T21:31:18.796Z",
     "last_opponent": "7992098821"
   },
   "8037826028": {
