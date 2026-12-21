@@ -30103,5 +30103,18 @@
     "elo_change": 2,
     "elo_loss": 2,
     "turns": 5
+  },
+  {
+    "game_id": "45912041",
+    "created_at": "2026-12-15T05:00:30.851Z",
+    "p1_id": "95151481274",
+    "p2_id": "8222729424",
+    "winner_id": "95151481274",
+    "loser_id": "8222729424",
+    "finished_at": "2026-12-20T21:55:26.000Z",
+    "template_id": 1594270,
+    "elo_change": 9,
+    "elo_loss": 5,
+    "turns": 8
   }
 ]

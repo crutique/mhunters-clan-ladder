@@ -674,11 +674,11 @@
   },
   "8222729424": {
     "name": "Al AssAff",
-    "elo": 868,
+    "elo": 863,
     "game_cap": 2,
     "missed_games": 0,
     "last_assigned_at": "2026-12-16T02:15:43.640Z",
-    "last_opponent": "9313400553"
+    "last_opponent": "95151481274"
   },
   "88117806994": {
     "name": "RameurA",
@@ -843,7 +843,7 @@
     "last_missed_at": "2026-12-08T05:00:00.154Z"
   },
   "95151481274": {
-    "elo": 1057,
+    "elo": 1066,
     "missed_games": 0,
     "in_clan": false,
     "name": "rivancaleb",
@@ -855,7 +855,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-16T02:15:42.510Z",
-    "last_opponent": "28867016"
+    "last_opponent": "8222729424"
   },
   "4957355558": {
     "elo": 1095,
