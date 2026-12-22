@@ -239,10 +239,10 @@
     "name": "Word Walker",
     "elo": 806,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_opponent": "55103688501",
+    "missed_games": 1,
+    "last_opponent": "16127869941",
     "last_assigned_at": "2026-12-22T17:32:29.397Z",
-    "last_missed_at": "2026-12-19T18:22:38.918Z"
+    "last_missed_at": "2026-12-22T22:59:59.614Z"
   },
   "4543063534": {
     "name": "Farah♦",
@@ -589,7 +589,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "last_assigned_at": "2026-12-22T17:32:31.025Z",
-    "last_opponent": "1477223682"
+    "last_opponent": "9313400553"
   },
   "4353717389": {
     "name": "Krys",
