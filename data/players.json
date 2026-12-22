@@ -17,10 +17,10 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1173,
+    "elo": 1175,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "7992098821",
+    "last_opponent": "4155523061",
     "last_assigned_at": "2026-12-19T14:06:41.288Z"
   },
   "81598466": {
@@ -148,11 +148,11 @@
   },
   "4155523061": {
     "name": "AGEHNT SMITH",
-    "elo": 756,
+    "elo": 754,
     "game_cap": 2,
     "missed_games": 0,
     "last_assigned_at": "2026-12-21T08:48:41.019Z",
-    "last_opponent": "55103688501"
+    "last_opponent": "28867016"
   },
   "4180490094": {
     "name": "Woololo",
