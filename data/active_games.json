@@ -6,7 +6,7 @@
     "p2_id": "4957355558",
     "template_id": 1579656,
     "game_state": "Playing",
-    "current_turn": 7
+    "current_turn": 8
   },
   {
     "game_id": "45912042",
@@ -51,7 +51,7 @@
     "p2_id": "79105823914",
     "template_id": 1594267,
     "game_state": "Playing",
-    "current_turn": 6
+    "current_turn": 8
   },
   {
     "game_id": "45928067",
@@ -131,7 +131,7 @@
     "p2_id": "53134900057",
     "template_id": 1587200,
     "game_state": "Playing",
-    "current_turn": 5
+    "current_turn": 6
   },
   {
     "game_id": "45958942",
@@ -140,7 +140,7 @@
     "p2_id": "41109944357",
     "template_id": 1594269,
     "game_state": "Playing",
-    "current_turn": 2
+    "current_turn": 4
   },
   {
     "game_id": "45958944",
@@ -174,8 +174,8 @@
     "p1_id": "55103688501",
     "p2_id": "95151481274",
     "template_id": 1594269,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 0
   },
   {
     "game_id": "45965291",
@@ -183,8 +183,8 @@
     "p1_id": "16127869941",
     "p2_id": "28867016",
     "template_id": 1587197,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 1
   },
   {
     "game_id": "45965292",
