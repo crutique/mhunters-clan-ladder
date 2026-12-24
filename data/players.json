@@ -61,7 +61,7 @@
     "last_missed_at": "2026-12-13T15:55:35.345Z"
   },
   "1477223682": {
-    "elo": 1090,
+    "elo": 1067,
     "missed_games": 0,
     "in_clan": false,
     "name": "koning",
@@ -73,7 +73,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-22T17:32:29.397Z",
-    "last_opponent": "16127869941"
+    "last_opponent": "8037826028"
   },
   "1822261234": {
     "name": "fifi",
@@ -108,7 +108,7 @@
     "game_cap": 3,
     "missed_games": 0,
     "last_opponent": "38118104339",
-    "last_assigned_at": "2026-12-24T06:06:04.773Z"
+    "last_assigned_at": "2026-12-24T13:44:22.224Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -239,7 +239,7 @@
     "name": "Word Walker",
     "elo": 806,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_opponent": "16127869941",
     "last_assigned_at": "2026-12-23T19:56:20.720Z",
     "last_missed_at": "2026-12-22T22:59:59.614Z"
@@ -962,11 +962,11 @@
   },
   "8037826028": {
     "name": "iliadaset",
-    "elo": 987,
+    "elo": 1012,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-21T19:49:09.398Z",
-    "last_opponent": "9313400553"
+    "last_assigned_at": "2026-12-24T13:44:22.224Z",
+    "last_opponent": "1477223682"
   }
 }
