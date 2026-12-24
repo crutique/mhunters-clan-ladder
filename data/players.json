@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1416,
+    "elo": 1427,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "79105823914",
-    "last_assigned_at": "2026-12-17T10:55:59.599Z"
+    "last_opponent": "71148639731",
+    "last_assigned_at": "2026-12-24T00:15:59.345Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -434,20 +434,20 @@
   },
   "71148639731": {
     "name": "Nick",
-    "elo": 1186,
+    "elo": 1182,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-21T08:48:40.269Z",
-    "last_opponent": "7992098821",
+    "last_assigned_at": "2026-12-24T00:15:59.911Z",
+    "last_opponent": "3346775331",
     "last_missed_at": "2026-12-21T08:48:39.274Z"
   },
   "71155120841": {
     "name": "Ventura",
-    "elo": 1295,
+    "elo": 1288,
     "game_cap": 1,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-16T02:15:44.259Z",
-    "last_opponent": "88110265403"
+    "last_assigned_at": "2026-12-24T00:15:59.911Z",
+    "last_opponent": "3346775331"
   },
   "6411877352": {
     "name": "Kratos",
@@ -957,7 +957,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-22T17:32:29.943Z",
+    "last_assigned_at": "2026-12-24T00:15:59.345Z",
     "last_opponent": "8222729424"
   },
   "8037826028": {
