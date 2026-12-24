@@ -30347,5 +30347,53 @@
     "elo_change": 25,
     "elo_loss": 23,
     "turns": 9
+  },
+  {
+    "game_id": "45918866",
+    "created_at": "2026-12-16T02:15:43.640Z",
+    "p1_id": "8294358602",
+    "p2_id": "8222729424",
+    "winner_id": "8294358602",
+    "loser_id": "8222729424",
+    "finished_at": "2026-12-24T16:29:08.000Z",
+    "template_id": 1594271,
+    "elo_change": 7,
+    "elo_loss": 5,
+    "turns": 4
+  },
+  {
+    "game_id": "45924962",
+    "created_at": "2026-12-16T22:11:28.848Z",
+    "p1_id": "53134900057",
+    "p2_id": "79105823914",
+    "winner_id": "53134900057",
+    "loser_id": "79105823914",
+    "finished_at": "2026-12-24T16:25:02.000Z",
+    "template_id": 1594267,
+    "elo_change": 8,
+    "elo_loss": 8,
+    "turns": 14
+  },
+  {
+    "game_id": "45958944",
+    "created_at": "2026-12-21T19:49:09.398Z",
+    "p1_id": "8037826028",
+    "p2_id": "38118104339",
+    "template_id": 1573499,
+    "finished_at": "2026-12-24T19:58:08.624Z",
+    "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45975006",
+    "created_at": "2026-12-24T00:15:59.345Z",
+    "p1_id": "3346775331",
+    "p2_id": "41109944357",
+    "winner_id": "3346775331",
+    "loser_id": "41109944357",
+    "finished_at": "2026-12-24T15:34:59.000Z",
+    "template_id": 1579661,
+    "elo_change": 2,
+    "elo_loss": 3,
+    "turns": 11
   }
 ]
