@@ -15,7 +15,7 @@
     "p2_id": "28867016",
     "template_id": 1579660,
     "game_state": "Playing",
-    "current_turn": 3
+    "current_turn": 4
   },
   {
     "game_id": "45938676",
@@ -69,7 +69,7 @@
     "p2_id": "53134900057",
     "template_id": 1587200,
     "game_state": "Playing",
-    "current_turn": 8
+    "current_turn": 10
   },
   {
     "game_id": "45965288",
@@ -78,7 +78,7 @@
     "p2_id": "1477223682",
     "template_id": 1573498,
     "game_state": "Playing",
-    "current_turn": 1
+    "current_turn": 2
   },
   {
     "game_id": "45965290",
@@ -87,7 +87,7 @@
     "p2_id": "95151481274",
     "template_id": 1594269,
     "game_state": "Playing",
-    "current_turn": 1
+    "current_turn": 4
   },
   {
     "game_id": "45965291",
@@ -165,7 +165,8 @@
     "p1_id": "1477223682",
     "p2_id": "53134900057",
     "template_id": 1573499,
-    "game_state": "WaitingForPlayers"
+    "game_state": "Playing",
+    "current_turn": 2
   },
   {
     "game_id": "45979996",
