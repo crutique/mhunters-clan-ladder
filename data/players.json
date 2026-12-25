@@ -167,7 +167,7 @@
     "name": "krinid",
     "elo": 946,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_opponent": "41109944357",
     "last_assigned_at": "2026-12-25T00:10:35.260Z",
     "last_missed_at": "2026-12-25T00:10:34.351Z"
@@ -213,7 +213,7 @@
     "name": "Wolkenstern",
     "elo": 1069,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "last_opponent": "8037826028",
     "last_assigned_at": "2026-12-25T00:10:35.904Z",
     "last_missed_at": "2026-12-25T00:10:34.218Z"
