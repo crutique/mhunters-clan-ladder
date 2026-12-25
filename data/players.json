@@ -843,7 +843,7 @@
     "last_missed_at": "2026-12-25T19:47:45.543Z"
   },
   "95151481274": {
-    "elo": 1102,
+    "elo": 1112,
     "missed_games": 0,
     "in_clan": false,
     "name": "rivancaleb",
@@ -855,7 +855,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-25T19:47:48.117Z",
-    "last_opponent": "53134900057"
+    "last_opponent": "55103688501"
   },
   "4957355558": {
     "elo": 1095,
@@ -920,7 +920,7 @@
     "last_missed_at": "2026-12-24T19:58:08.624Z"
   },
   "55103688501": {
-    "elo": 952,
+    "elo": 944,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -932,7 +932,7 @@
       "icon_v": "439519665.png"
     },
     "last_assigned_at": "2026-12-22T17:32:30.479Z",
-    "last_opponent": "9313400553",
+    "last_opponent": "95151481274",
     "last_missed_at": "2026-12-21T19:49:06.761Z"
   },
   "57143563837": {
@@ -964,7 +964,7 @@
     "name": "iliadaset",
     "elo": 1012,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "in_clan": true,
     "last_assigned_at": "2026-12-25T19:47:47.567Z",
     "last_opponent": "8294358602",
