@@ -108,7 +108,7 @@
     "game_cap": 3,
     "missed_games": 0,
     "last_opponent": "41109944357",
-    "last_assigned_at": "2026-12-24T13:44:22.224Z"
+    "last_assigned_at": "2026-12-25T00:10:35.260Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -167,10 +167,10 @@
     "name": "krinid",
     "elo": 946,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_opponent": "53134900057",
-    "last_assigned_at": "2026-12-24T19:58:11.389Z",
-    "last_missed_at": "2026-12-04T08:56:39.725Z"
+    "missed_games": 1,
+    "last_opponent": "41109944357",
+    "last_assigned_at": "2026-12-25T00:10:35.260Z",
+    "last_missed_at": "2026-12-25T00:10:34.351Z"
   },
   "88110265403": {
     "name": "Crouton",
@@ -213,10 +213,10 @@
     "name": "Wolkenstern",
     "elo": 1069,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_opponent": "8222729424",
-    "last_assigned_at": "2026-12-24T19:58:10.277Z",
-    "last_missed_at": "2026-12-02T10:47:54.335Z"
+    "missed_games": 1,
+    "last_opponent": "8037826028",
+    "last_assigned_at": "2026-12-25T00:10:35.904Z",
+    "last_missed_at": "2026-12-25T00:10:34.218Z"
   },
   "58134761580": {
     "name": "ExFailures",
@@ -957,8 +957,8 @@
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-24T19:58:11.389Z",
-    "last_opponent": "3346775331"
+    "last_assigned_at": "2026-12-25T00:10:35.904Z",
+    "last_opponent": "79105823914"
   },
   "8037826028": {
     "name": "iliadaset",
@@ -967,7 +967,7 @@
     "missed_games": 1,
     "in_clan": true,
     "last_assigned_at": "2026-12-24T19:58:10.277Z",
-    "last_opponent": "38118104339",
+    "last_opponent": "8294358602",
     "last_missed_at": "2026-12-24T19:58:08.624Z"
   }
 }
