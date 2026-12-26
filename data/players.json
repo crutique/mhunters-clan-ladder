@@ -107,8 +107,8 @@
     "elo": 1431,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "41109944357",
-    "last_assigned_at": "2026-12-25T00:10:35.260Z"
+    "last_opponent": "4155523061",
+    "last_assigned_at": "2026-12-26T05:45:44.298Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -151,8 +151,8 @@
     "elo": 751,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-24T06:06:04.773Z",
-    "last_opponent": "41109944357"
+    "last_assigned_at": "2026-12-26T05:45:43.718Z",
+    "last_opponent": "3346775331"
   },
   "4180490094": {
     "name": "Woololo",
@@ -854,7 +854,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-25T19:47:48.117Z",
+    "last_assigned_at": "2026-12-26T05:45:44.298Z",
     "last_opponent": "55103688501"
   },
   "4957355558": {
@@ -931,7 +931,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-22T17:32:30.479Z",
+    "last_assigned_at": "2026-12-26T05:45:43.718Z",
     "last_opponent": "95151481274",
     "last_missed_at": "2026-12-21T19:49:06.761Z"
   },
