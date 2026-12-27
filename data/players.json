@@ -148,11 +148,11 @@
   },
   "4155523061": {
     "name": "AGEHNT SMITH",
-    "elo": 751,
+    "elo": 746,
     "game_cap": 2,
     "missed_games": 0,
     "last_assigned_at": "2026-12-26T05:45:43.718Z",
-    "last_opponent": "3346775331"
+    "last_opponent": "7992098821"
   },
   "4180490094": {
     "name": "Woololo",
@@ -767,7 +767,7 @@
     "game_cap": 2,
     "missed_games": 4,
     "in_clan": true,
-    "last_assigned_at": "2026-11-13T15:52:19.227Z",
+    "last_assigned_at": "2026-12-27T05:37:35.837Z",
     "last_opponent": "4555082823",
     "last_missed_at": "2026-10-05T18:25:56.000Z"
   },
@@ -889,7 +889,7 @@
     "last_missed_at": "2026-12-13T15:55:36.509Z"
   },
   "7992098821": {
-    "elo": 955,
+    "elo": 962,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -900,8 +900,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-25T19:47:48.661Z",
-    "last_opponent": "16127869941"
+    "last_assigned_at": "2026-12-27T05:37:35.837Z",
+    "last_opponent": "4155523061"
   },
   "38118104339": {
     "elo": 1027,
