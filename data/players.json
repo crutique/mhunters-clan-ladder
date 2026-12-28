@@ -17,10 +17,10 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1175,
+    "elo": 1181,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "3346775331",
+    "last_opponent": "8037826028",
     "last_assigned_at": "2026-12-26T23:38:54.137Z"
   },
   "81598466": {
@@ -964,12 +964,12 @@
   },
   "8037826028": {
     "name": "iliadaset",
-    "elo": 1009,
+    "elo": 998,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
     "last_assigned_at": "2026-12-25T19:47:47.567Z",
-    "last_opponent": "3346775331",
+    "last_opponent": "28867016",
     "last_missed_at": "2026-12-24T19:58:08.624Z"
   }
 }

@@ -72,22 +72,13 @@
     "current_turn": -1
   },
   {
-    "game_id": "45985573",
-    "created_at": "2026-12-25T19:47:47.567Z",
-    "p1_id": "28867016",
-    "p2_id": "8037826028",
-    "template_id": 1594269,
-    "game_state": "Playing",
-    "current_turn": 0
-  },
-  {
     "game_id": "45985576",
     "created_at": "2026-12-25T19:47:48.661Z",
     "p1_id": "53134900057",
     "p2_id": "7992098821",
     "template_id": 1579661,
     "game_state": "Playing",
-    "current_turn": 10
+    "current_turn": 11
   },
   {
     "game_id": "45985577",
@@ -103,8 +94,8 @@
     "p1_id": "55103688501",
     "p2_id": "4155523061",
     "template_id": 1587198,
-    "game_state": "DistributingTerritories",
-    "current_turn": -1
+    "game_state": "Playing",
+    "current_turn": 0
   },
   {
     "game_id": "45991493",
@@ -145,41 +136,49 @@
     "created_at": "2026-12-27T23:47:41.265Z",
     "p1_id": "3346775331",
     "p2_id": "41109944357",
-    "template_id": 1579656
+    "template_id": 1579656,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45999835",
     "created_at": "2026-12-27T23:47:42.062Z",
     "p1_id": "3346775331",
     "p2_id": "53134900057",
-    "template_id": 1594269
+    "template_id": 1594269,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45999836",
     "created_at": "2026-12-27T23:47:42.663Z",
     "p1_id": "79105823914",
     "p2_id": "9313400553",
-    "template_id": 1587201
+    "template_id": 1587201,
+    "game_state": "Playing",
+    "current_turn": 7
   },
   {
     "game_id": "45999837",
     "created_at": "2026-12-27T23:47:43.256Z",
     "p1_id": "3346775331",
     "p2_id": "88110265403",
-    "template_id": 1579662
+    "template_id": 1579662,
+    "game_state": "WaitingForPlayers"
   },
   {
     "game_id": "45999838",
     "created_at": "2026-12-27T23:47:43.850Z",
     "p1_id": "79105823914",
     "p2_id": "38118104339",
-    "template_id": 1573495
+    "template_id": 1573495,
+    "game_state": "Playing",
+    "current_turn": 1
   },
   {
     "game_id": "45999839",
     "created_at": "2026-12-27T23:47:44.444Z",
     "p1_id": "95151481274",
     "p2_id": "4155523061",
-    "template_id": 1579657
+    "template_id": 1579657,
+    "game_state": "WaitingForPlayers"
   }
 ]
