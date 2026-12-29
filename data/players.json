@@ -25,11 +25,11 @@
   },
   "81598466": {
     "name": "Tim 🍌",
-    "elo": 723,
+    "elo": 721,
     "game_cap": 2,
-    "missed_games": 3,
-    "last_opponent": "88110265403",
-    "last_assigned_at": "2026-12-26T23:38:55.245Z",
+    "missed_games": 0,
+    "last_opponent": "9482920905",
+    "last_assigned_at": "2026-12-29T09:28:06.548Z",
     "last_missed_at": "2026-11-29T06:27:26.225Z"
   },
   "266160220": {
@@ -165,11 +165,11 @@
   },
   "79105823914": {
     "name": "krinid",
-    "elo": 945,
+    "elo": 951,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "3346775331",
-    "last_assigned_at": "2026-12-27T23:47:43.850Z",
+    "last_opponent": "9313400553",
+    "last_assigned_at": "2026-12-29T09:28:04.933Z",
     "last_missed_at": "2026-12-25T00:10:34.351Z"
   },
   "88110265403": {
@@ -202,11 +202,11 @@
   },
   "9482920905": {
     "name": "Ethosys",
-    "elo": 1118,
+    "elo": 1121,
     "game_cap": 2,
-    "missed_games": 3,
-    "last_opponent": "64126464642",
-    "last_assigned_at": "2026-12-26T23:38:55.245Z",
+    "missed_games": 0,
+    "last_opponent": "81598466",
+    "last_assigned_at": "2026-12-29T09:28:05.494Z",
     "last_missed_at": "2026-10-30T20:46:56.000Z"
   },
   "8294358602": {
@@ -237,11 +237,11 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 793,
+    "elo": 787,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "8222729424",
-    "last_assigned_at": "2026-12-29T01:49:05.106Z",
+    "last_opponent": "79105823914",
+    "last_assigned_at": "2026-12-29T09:28:05.494Z",
     "last_missed_at": "2026-12-22T22:59:59.614Z"
   },
   "4543063534": {
@@ -705,7 +705,7 @@
     "elo": 764,
     "game_cap": 2,
     "missed_games": 2,
-    "last_assigned_at": "2026-12-15T05:00:32.546Z",
+    "last_assigned_at": "2026-12-29T09:28:06.548Z",
     "last_opponent": "89114164339",
     "last_missed_at": "2026-11-09T17:22:24.000Z"
   },
