@@ -21,7 +21,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "last_opponent": "1477223682",
-    "last_assigned_at": "2026-12-28T16:31:55.035Z"
+    "last_assigned_at": "2026-12-29T01:49:07.002Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -88,10 +88,10 @@
     "name": "ElDuderino",
     "elo": 980,
     "game_cap": 2,
-    "missed_games": 22,
-    "last_opponent": "28867016",
+    "missed_games": 23,
+    "last_opponent": "16127869941",
     "last_assigned_at": "2026-12-25T19:47:49.723Z",
-    "last_missed_at": "2026-10-02T20:43:40.000Z"
+    "last_missed_at": "2026-12-29T01:49:01.240Z"
   },
   "3330212221": {
     "name": "blue_stream",
@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1442,
+    "elo": 1449,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "79105823914",
-    "last_assigned_at": "2026-12-27T23:47:43.256Z"
+    "last_opponent": "88110265403",
+    "last_assigned_at": "2026-12-29T01:49:07.576Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -174,11 +174,11 @@
   },
   "88110265403": {
     "name": "Crouton",
-    "elo": 1315,
+    "elo": 1295,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "9313400553",
-    "last_assigned_at": "2026-12-27T23:47:43.256Z"
+    "last_opponent": "3346775331",
+    "last_assigned_at": "2026-12-29T01:49:06.449Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -211,11 +211,11 @@
   },
   "8294358602": {
     "name": "Wolkenstern",
-    "elo": 1088,
+    "elo": 1099,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "28867016",
-    "last_assigned_at": "2026-12-25T19:47:47.005Z",
+    "last_opponent": "41109944357",
+    "last_assigned_at": "2026-12-29T01:49:03.891Z",
     "last_missed_at": "2026-12-25T00:10:34.218Z"
   },
   "58134761580": {
@@ -237,11 +237,11 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 801,
+    "elo": 793,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "88110265403",
-    "last_assigned_at": "2026-12-27T23:47:42.663Z",
+    "last_opponent": "8222729424",
+    "last_assigned_at": "2026-12-29T01:49:05.106Z",
     "last_missed_at": "2026-12-22T22:59:59.614Z"
   },
   "4543063534": {
@@ -434,11 +434,11 @@
   },
   "71148639731": {
     "name": "Nick",
-    "elo": 1182,
+    "elo": 1196,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-24T00:15:59.911Z",
-    "last_opponent": "3346775331",
+    "last_assigned_at": "2026-12-29T01:49:03.891Z",
+    "last_opponent": "88110265403",
     "last_missed_at": "2026-12-21T08:48:39.274Z"
   },
   "71155120841": {
@@ -590,8 +590,8 @@
     "elo": 1128,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-25T19:47:49.723Z",
-    "last_opponent": "7992098821"
+    "last_assigned_at": "2026-12-29T01:49:06.449Z",
+    "last_opponent": "2590914675"
   },
   "4353717389": {
     "name": "Krys",
@@ -676,11 +676,11 @@
   },
   "8222729424": {
     "name": "Al AssAff",
-    "elo": 873,
+    "elo": 881,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-24T19:58:11.935Z",
-    "last_opponent": "8294358602"
+    "last_assigned_at": "2026-12-29T01:49:05.883Z",
+    "last_opponent": "9313400553"
   },
   "88117806994": {
     "name": "RameurA",
@@ -891,7 +891,7 @@
     "last_missed_at": "2026-12-13T15:55:36.509Z"
   },
   "7992098821": {
-    "elo": 979,
+    "elo": 994,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -902,8 +902,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-28T16:31:55.591Z",
-    "last_opponent": "53134900057"
+    "last_assigned_at": "2026-12-29T01:49:07.576Z",
+    "last_opponent": "8037826028"
   },
   "38118104339": {
     "elo": 1044,
@@ -955,21 +955,21 @@
   },
   "41109944357": {
     "name": "seb",
-    "elo": 1017,
+    "elo": 1002,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-27T23:47:41.265Z",
-    "last_opponent": "38118104339"
+    "last_assigned_at": "2026-12-29T01:49:07.002Z",
+    "last_opponent": "3346775331"
   },
   "8037826028": {
     "name": "iliadaset",
-    "elo": 998,
+    "elo": 978,
     "game_cap": 2,
     "missed_games": 0,
     "in_clan": true,
-    "last_assigned_at": "2026-12-28T16:31:55.591Z",
-    "last_opponent": "28867016",
+    "last_assigned_at": "2026-12-29T01:49:05.106Z",
+    "last_opponent": "7992098821",
     "last_missed_at": "2026-12-24T19:58:08.624Z"
   }
 }
