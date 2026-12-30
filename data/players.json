@@ -206,7 +206,7 @@
     "game_cap": 2,
     "missed_games": 0,
     "last_opponent": "81598466",
-    "last_assigned_at": "2026-12-29T09:28:05.494Z",
+    "last_assigned_at": "2026-12-30T06:10:33.945Z",
     "last_missed_at": "2026-10-30T20:46:56.000Z"
   },
   "8294358602": {
@@ -767,11 +767,11 @@
     "name": "JJJ_Senior",
     "elo": 1011,
     "game_cap": 2,
-    "missed_games": 4,
+    "missed_games": 5,
     "in_clan": true,
     "last_assigned_at": "2026-12-27T05:37:35.837Z",
-    "last_opponent": "4555082823",
-    "last_missed_at": "2026-10-05T18:25:56.000Z"
+    "last_opponent": "7992098821",
+    "last_missed_at": "2026-12-30T06:10:31.426Z"
   },
   "4555082823": {
     "name": "Super Smoove",
@@ -902,8 +902,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-29T17:56:55.554Z",
-    "last_opponent": "3346775331"
+    "last_assigned_at": "2026-12-30T06:10:34.569Z",
+    "last_opponent": "89133991720"
   },
   "38118104339": {
     "elo": 1044,
@@ -933,8 +933,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-29T17:56:54.143Z",
-    "last_opponent": "4957355558",
+    "last_assigned_at": "2026-12-30T06:10:34.569Z",
+    "last_opponent": "8037826028",
     "last_missed_at": "2026-12-21T19:49:06.761Z"
   },
   "57143563837": {
@@ -966,10 +966,10 @@
     "name": "iliadaset",
     "elo": 978,
     "game_cap": 2,
-    "missed_games": 0,
+    "missed_games": 1,
     "in_clan": true,
-    "last_assigned_at": "2026-12-29T17:56:54.143Z",
-    "last_opponent": "9313400553",
-    "last_missed_at": "2026-12-29T17:56:51.643Z"
+    "last_assigned_at": "2026-12-30T06:10:33.945Z",
+    "last_opponent": "55103688501",
+    "last_missed_at": "2026-12-30T06:10:32.992Z"
   }
 }
