@@ -104,11 +104,11 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1450,
+    "elo": 1452,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "7992098821",
-    "last_assigned_at": "2026-12-29T17:56:53.267Z"
+    "last_opponent": "8294358602",
+    "last_assigned_at": "2026-12-30T14:12:10.037Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -211,11 +211,11 @@
   },
   "8294358602": {
     "name": "Wolkenstern",
-    "elo": 1099,
+    "elo": 1096,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "71148639731",
-    "last_assigned_at": "2026-12-29T17:56:53.267Z",
+    "last_opponent": "3346775331",
+    "last_assigned_at": "2026-12-30T14:12:10.776Z",
     "last_missed_at": "2026-12-29T17:56:51.496Z"
   },
   "58134761580": {
@@ -676,11 +676,11 @@
   },
   "8222729424": {
     "name": "Al AssAff",
-    "elo": 881,
+    "elo": 875,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-29T01:49:05.883Z",
-    "last_opponent": "9313400553"
+    "last_assigned_at": "2026-12-30T14:12:10.776Z",
+    "last_opponent": "38118104339"
   },
   "88117806994": {
     "name": "RameurA",
@@ -906,7 +906,7 @@
     "last_opponent": "89133991720"
   },
   "38118104339": {
-    "elo": 1044,
+    "elo": 1053,
     "missed_games": 0,
     "in_clan": false,
     "name": "ouchudied",
@@ -917,8 +917,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-27T23:47:43.850Z",
-    "last_opponent": "41109944357",
+    "last_assigned_at": "2026-12-30T14:12:10.037Z",
+    "last_opponent": "8222729424",
     "last_missed_at": "2026-12-24T19:58:08.624Z"
   },
   "55103688501": {
@@ -966,7 +966,7 @@
     "name": "iliadaset",
     "elo": 978,
     "game_cap": 2,
-    "missed_games": 1,
+    "missed_games": 0,
     "in_clan": true,
     "last_assigned_at": "2026-12-30T06:10:33.945Z",
     "last_opponent": "55103688501",
