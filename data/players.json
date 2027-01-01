@@ -17,11 +17,11 @@
   },
   "28867016": {
     "name": "Swisster",
-    "elo": 1159,
+    "elo": 1161,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "41109944357",
-    "last_assigned_at": "2027-01-01T09:42:08.847Z"
+    "last_opponent": "9313400553",
+    "last_assigned_at": "2027-01-01T23:35:07.726Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -107,8 +107,8 @@
     "elo": 1453,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "53134900057",
-    "last_assigned_at": "2027-01-01T18:10:45.461Z"
+    "last_opponent": "9313400553",
+    "last_assigned_at": "2027-01-01T23:35:08.313Z"
   },
   "3428471447": {
     "name": "AyanM",
@@ -184,10 +184,10 @@
     "name": "Poldi",
     "elo": 1269,
     "game_cap": 2,
-    "missed_games": 3,
-    "last_opponent": "13128957162",
+    "missed_games": 4,
+    "last_opponent": "71155120841",
     "last_assigned_at": "2027-01-01T18:10:47.410Z",
-    "last_missed_at": "2026-11-28T20:26:51.640Z"
+    "last_missed_at": "2027-01-01T23:35:06.008Z"
   },
   "23154545458": {
     "name": "Light",
@@ -237,11 +237,11 @@
   },
   "9313400553": {
     "name": "Word Walker",
-    "elo": 784,
+    "elo": 782,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "1477223682",
-    "last_assigned_at": "2027-01-01T18:10:45.461Z",
+    "last_opponent": "3346775331",
+    "last_assigned_at": "2027-01-01T23:35:06.974Z",
     "last_missed_at": "2026-12-22T22:59:59.614Z"
   },
   "4543063534": {
@@ -446,8 +446,8 @@
     "elo": 1296,
     "game_cap": 1,
     "missed_games": 0,
-    "last_assigned_at": "2027-01-01T18:10:47.410Z",
-    "last_opponent": "71148639731"
+    "last_assigned_at": "2027-01-01T23:35:07.726Z",
+    "last_opponent": "84143567121"
   },
   "6411877352": {
     "name": "Kratos",
@@ -891,7 +891,7 @@
     "last_missed_at": "2026-12-13T15:55:36.509Z"
   },
   "7992098821": {
-    "elo": 1006,
+    "elo": 1017,
     "missed_games": 0,
     "in_clan": false,
     "name": "5p4c3m4n",
@@ -902,8 +902,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2027-01-01T01:22:47.227Z",
-    "last_opponent": "28867016"
+    "last_assigned_at": "2027-01-01T23:35:06.974Z",
+    "last_opponent": "55103688501"
   },
   "38118104339": {
     "elo": 1053,
@@ -922,7 +922,7 @@
     "last_missed_at": "2026-12-24T19:58:08.624Z"
   },
   "55103688501": {
-    "elo": 936,
+    "elo": 925,
     "missed_games": 0,
     "in_clan": false,
     "name": "weus",
@@ -933,8 +933,8 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-30T06:10:34.569Z",
-    "last_opponent": "8037826028",
+    "last_assigned_at": "2027-01-01T23:35:08.313Z",
+    "last_opponent": "7992098821",
     "last_missed_at": "2026-12-21T19:49:06.761Z"
   },
   "57143563837": {
