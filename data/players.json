@@ -104,10 +104,10 @@
   },
   "3346775331": {
     "name": "Gatsu12",
-    "elo": 1452,
+    "elo": 1453,
     "game_cap": 3,
     "missed_games": 0,
-    "last_opponent": "8294358602",
+    "last_opponent": "53134900057",
     "last_assigned_at": "2026-12-30T14:12:10.037Z"
   },
   "3428471447": {
@@ -711,11 +711,11 @@
   },
   "53134900057": {
     "name": "extelon",
-    "elo": 1003,
+    "elo": 1002,
     "game_cap": 2,
     "missed_games": 0,
-    "last_assigned_at": "2026-12-31T12:15:20.410Z",
-    "last_opponent": "28867016",
+    "last_assigned_at": "2027-01-01T01:22:47.227Z",
+    "last_opponent": "3346775331",
     "in_clan": false,
     "departed_at": "2026-07-09T17:55:01.762Z",
     "guest": true,
@@ -902,7 +902,7 @@
       "name": "Undisputed",
       "icon_v": "439519665.png"
     },
-    "last_assigned_at": "2026-12-31T12:15:19.847Z",
+    "last_assigned_at": "2027-01-01T01:22:47.227Z",
     "last_opponent": "28867016"
   },
   "38118104339": {
