@@ -31050,5 +31050,31 @@
     "template_id": 1579656,
     "finished_at": "2027-01-01T09:42:06.421Z",
     "note": "Timed Out (Lobby)"
+  },
+  {
+    "game_id": "45975007",
+    "created_at": "2026-12-24T00:15:59.911Z",
+    "p1_id": "71148639731",
+    "p2_id": "71155120841",
+    "winner_id": "71155120841",
+    "loser_id": "71148639731",
+    "finished_at": "2027-01-01T14:13:37.000Z",
+    "template_id": 1579662,
+    "elo_change": 8,
+    "elo_loss": 8,
+    "turns": 13
+  },
+  {
+    "game_id": "46012443",
+    "created_at": "2026-12-29T17:56:56.092Z",
+    "p1_id": "1477223682",
+    "p2_id": "9313400553",
+    "winner_id": "1477223682",
+    "loser_id": "9313400553",
+    "finished_at": "2027-01-01T17:46:40.000Z",
+    "template_id": 1573497,
+    "elo_change": 4,
+    "elo_loss": 3,
+    "turns": 9
   }
 ]
