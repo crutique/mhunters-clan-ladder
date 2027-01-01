@@ -24,7 +24,7 @@
     "p2_id": "8294358602",
     "template_id": 1594270,
     "game_state": "Playing",
-    "current_turn": 7
+    "current_turn": 8
   },
   {
     "game_id": "45988194",
@@ -63,21 +63,13 @@
     "current_turn": 7
   },
   {
-    "game_id": "46007928",
-    "created_at": "2026-12-29T01:49:04.539Z",
-    "p1_id": "88110265403",
-    "p2_id": "41109944357",
-    "template_id": 1579663,
-    "game_state": "WaitingForPlayers"
-  },
-  {
     "game_id": "46007930",
     "created_at": "2026-12-29T01:49:05.883Z",
     "p1_id": "8222729424",
     "p2_id": "3346775331",
     "template_id": 1579661,
     "game_state": "Playing",
-    "current_turn": 11
+    "current_turn": 13
   },
   {
     "game_id": "46007931",
@@ -89,29 +81,13 @@
     "current_turn": 4
   },
   {
-    "game_id": "46007932",
-    "created_at": "2026-12-29T01:49:07.002Z",
-    "p1_id": "41109944357",
-    "p2_id": "28867016",
-    "template_id": 1574451,
-    "game_state": "WaitingForPlayers"
-  },
-  {
-    "game_id": "46009570",
-    "created_at": "2026-12-29T09:28:05.494Z",
-    "p1_id": "9482920905",
-    "p2_id": "9313400553",
-    "template_id": 1579656,
-    "game_state": "WaitingForPlayers"
-  },
-  {
     "game_id": "46012443",
     "created_at": "2026-12-29T17:56:56.092Z",
     "p1_id": "1477223682",
     "p2_id": "9313400553",
     "template_id": 1573497,
     "game_state": "Playing",
-    "current_turn": 7
+    "current_turn": 8
   },
   {
     "game_id": "46016179",
@@ -180,6 +156,21 @@
     "created_at": "2027-01-01T01:22:47.227Z",
     "p1_id": "53134900057",
     "p2_id": "7992098821",
-    "template_id": 1579656
+    "template_id": 1579656,
+    "game_state": "WaitingForPlayers"
+  },
+  {
+    "game_id": "46030707",
+    "created_at": "2027-01-01T09:42:08.847Z",
+    "p1_id": "28867016",
+    "p2_id": "9313400553",
+    "template_id": 1579662
+  },
+  {
+    "game_id": "46030708",
+    "created_at": "2027-01-01T09:42:09.520Z",
+    "p1_id": "9482920905",
+    "p2_id": "88110265403",
+    "template_id": 1594270
   }
 ]

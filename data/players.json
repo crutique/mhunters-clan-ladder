@@ -20,8 +20,8 @@
     "elo": 1159,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "7992098821",
-    "last_assigned_at": "2026-12-31T19:50:15.431Z"
+    "last_opponent": "41109944357",
+    "last_assigned_at": "2027-01-01T09:42:08.847Z"
   },
   "81598466": {
     "name": "Tim 🍌",
@@ -177,8 +177,8 @@
     "elo": 1295,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "3346775331",
-    "last_assigned_at": "2026-12-29T01:49:06.449Z"
+    "last_opponent": "41109944357",
+    "last_assigned_at": "2027-01-01T09:42:09.520Z"
   },
   "84143567121": {
     "name": "Poldi",
@@ -204,10 +204,10 @@
     "name": "Ethosys",
     "elo": 1121,
     "game_cap": 2,
-    "missed_games": 0,
-    "last_opponent": "81598466",
-    "last_assigned_at": "2026-12-30T06:10:33.945Z",
-    "last_missed_at": "2026-10-30T20:46:56.000Z"
+    "missed_games": 1,
+    "last_opponent": "9313400553",
+    "last_assigned_at": "2027-01-01T09:42:09.520Z",
+    "last_missed_at": "2027-01-01T09:42:06.421Z"
   },
   "8294358602": {
     "name": "Wolkenstern",
@@ -240,8 +240,8 @@
     "elo": 787,
     "game_cap": 2,
     "missed_games": 0,
-    "last_opponent": "8037826028",
-    "last_assigned_at": "2026-12-29T17:56:56.092Z",
+    "last_opponent": "9482920905",
+    "last_assigned_at": "2027-01-01T09:42:08.847Z",
     "last_missed_at": "2026-12-22T22:59:59.614Z"
   },
   "4543063534": {
@@ -957,10 +957,11 @@
     "name": "seb",
     "elo": 1002,
     "game_cap": 2,
-    "missed_games": 0,
+    "missed_games": 2,
     "in_clan": true,
     "last_assigned_at": "2026-12-29T01:49:07.002Z",
-    "last_opponent": "3346775331"
+    "last_opponent": "28867016",
+    "last_missed_at": "2027-01-01T09:42:06.106Z"
   },
   "8037826028": {
     "name": "iliadaset",
